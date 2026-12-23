@@ -1,0 +1,7202 @@
+{
+  "name": "LR-MultiHop-Bench v1",
+  "seed": 2026,
+  "description": "Reproducible TyDiQA/MLQA-style low-resource multilingual multi-hop QA benchmark with hard relation-conflict distractors.",
+  "languages": [
+    "sw",
+    "bn",
+    "te"
+  ],
+  "documents": [
+    {
+      "id": "sw_d00",
+      "language": "sw",
+      "text": "Amina alizaliwa huko Dar es Salaam.",
+      "text_en": "Amina born in Dar es Salaam.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "c0",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d01",
+      "language": "sw",
+      "text": "Amina alifanya kazi katika Chuo Kikuu cha Dar es Salaam.",
+      "text_en": "Amina worked at University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "worked_at",
+      "object": "o0",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d02",
+      "language": "sw",
+      "text": "Amina alianzisha Shirika la Amani.",
+      "text_en": "Amina founded Peace Organization.",
+      "subject": "amina",
+      "relation": "founded",
+      "object": "o3",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d03",
+      "language": "sw",
+      "text": "Amina aliandika Kitabu cha Bahari.",
+      "text_en": "Amina author of Book of the Sea.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "w0",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d04",
+      "language": "sw",
+      "text": "Juma alizaliwa huko Nairobi.",
+      "text_en": "Juma born in Nairobi.",
+      "subject": "juma",
+      "relation": "born_in",
+      "object": "c1",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d05",
+      "language": "sw",
+      "text": "Juma alifanya kazi katika Chuo Kikuu cha Nairobi.",
+      "text_en": "Juma worked at University of Nairobi.",
+      "subject": "juma",
+      "relation": "worked_at",
+      "object": "o1",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d06",
+      "language": "sw",
+      "text": "Juma alianzisha Chuo Kikuu cha Kampala.",
+      "text_en": "Juma founded University of Kampala.",
+      "subject": "juma",
+      "relation": "founded",
+      "object": "o4",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d07",
+      "language": "sw",
+      "text": "Juma aliandika Wimbo wa Amani.",
+      "text_en": "Juma author of Song of Peace.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "w1",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d08",
+      "language": "sw",
+      "text": "Neema alizaliwa huko Kampala.",
+      "text_en": "Neema born in Kampala.",
+      "subject": "neema",
+      "relation": "born_in",
+      "object": "c2",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d09",
+      "language": "sw",
+      "text": "Neema alifanya kazi katika Makumbusho ya Kitaifa.",
+      "text_en": "Neema worked at National Museum.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "o2",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d10",
+      "language": "sw",
+      "text": "Neema alianzisha Chuo cha Ufundi.",
+      "text_en": "Neema founded Technical College.",
+      "subject": "neema",
+      "relation": "founded",
+      "object": "o5",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d11",
+      "language": "sw",
+      "text": "Neema aliandika Hadithi za Mlima.",
+      "text_en": "Neema author of Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "w2",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d12",
+      "language": "sw",
+      "text": "Baraka alizaliwa huko Mombasa.",
+      "text_en": "Baraka born in Mombasa.",
+      "subject": "baraka",
+      "relation": "born_in",
+      "object": "c3",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d13",
+      "language": "sw",
+      "text": "Baraka alifanya kazi katika Shirika la Amani.",
+      "text_en": "Baraka worked at Peace Organization.",
+      "subject": "baraka",
+      "relation": "worked_at",
+      "object": "o3",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d14",
+      "language": "sw",
+      "text": "Baraka alianzisha Jumuiya ya Wafanyabiashara.",
+      "text_en": "Baraka founded Business Association.",
+      "subject": "baraka",
+      "relation": "founded",
+      "object": "o6",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d15",
+      "language": "sw",
+      "text": "Baraka aliandika Barua za Jioni.",
+      "text_en": "Baraka author of Evening Letters.",
+      "subject": "baraka",
+      "relation": "author_of",
+      "object": "w3",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d16",
+      "language": "sw",
+      "text": "Zawadi alizaliwa huko Kigali.",
+      "text_en": "Zawadi born in Kigali.",
+      "subject": "zawadi",
+      "relation": "born_in",
+      "object": "c4",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d17",
+      "language": "sw",
+      "text": "Zawadi alifanya kazi katika Chuo Kikuu cha Kampala.",
+      "text_en": "Zawadi worked at University of Kampala.",
+      "subject": "zawadi",
+      "relation": "worked_at",
+      "object": "o4",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d18",
+      "language": "sw",
+      "text": "Zawadi alianzisha Kituo cha Utamaduni.",
+      "text_en": "Zawadi founded Cultural Center.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "o7",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d19",
+      "language": "sw",
+      "text": "Zawadi aliandika Kitabu cha Bahari.",
+      "text_en": "Zawadi author of Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "author_of",
+      "object": "w0",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d20",
+      "language": "sw",
+      "text": "Haki alizaliwa huko Arusha.",
+      "text_en": "Haki born in Arusha.",
+      "subject": "haki",
+      "relation": "born_in",
+      "object": "c5",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d21",
+      "language": "sw",
+      "text": "Haki alifanya kazi katika Chuo cha Ufundi.",
+      "text_en": "Haki worked at Technical College.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "o5",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d22",
+      "language": "sw",
+      "text": "Haki alianzisha Chuo Kikuu cha Dar es Salaam.",
+      "text_en": "Haki founded University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "founded",
+      "object": "o0",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d23",
+      "language": "sw",
+      "text": "Haki aliandika Wimbo wa Amani.",
+      "text_en": "Haki author of Song of Peace.",
+      "subject": "haki",
+      "relation": "author_of",
+      "object": "w1",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d24",
+      "language": "sw",
+      "text": "Sana alizaliwa huko Zanzibar.",
+      "text_en": "Sana born in Zanzibar.",
+      "subject": "sana",
+      "relation": "born_in",
+      "object": "c6",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d25",
+      "language": "sw",
+      "text": "Sana alifanya kazi katika Jumuiya ya Wafanyabiashara.",
+      "text_en": "Sana worked at Business Association.",
+      "subject": "sana",
+      "relation": "worked_at",
+      "object": "o6",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d26",
+      "language": "sw",
+      "text": "Sana alianzisha Chuo Kikuu cha Nairobi.",
+      "text_en": "Sana founded University of Nairobi.",
+      "subject": "sana",
+      "relation": "founded",
+      "object": "o1",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d27",
+      "language": "sw",
+      "text": "Sana aliandika Hadithi za Mlima.",
+      "text_en": "Sana author of Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "author_of",
+      "object": "w2",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d28",
+      "language": "sw",
+      "text": "Tatu alizaliwa huko Dodoma.",
+      "text_en": "Tatu born in Dodoma.",
+      "subject": "tatu",
+      "relation": "born_in",
+      "object": "c7",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d29",
+      "language": "sw",
+      "text": "Tatu alifanya kazi katika Kituo cha Utamaduni.",
+      "text_en": "Tatu worked at Cultural Center.",
+      "subject": "tatu",
+      "relation": "worked_at",
+      "object": "o7",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d30",
+      "language": "sw",
+      "text": "Tatu alianzisha Makumbusho ya Kitaifa.",
+      "text_en": "Tatu founded National Museum.",
+      "subject": "tatu",
+      "relation": "founded",
+      "object": "o2",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d31",
+      "language": "sw",
+      "text": "Tatu aliandika Barua za Jioni.",
+      "text_en": "Tatu author of Evening Letters.",
+      "subject": "tatu",
+      "relation": "author_of",
+      "object": "w3",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d32",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Dar es Salaam iko huko Dar es Salaam.",
+      "text_en": "University of Dar es Salaam located in Dar es Salaam.",
+      "subject": "o0",
+      "relation": "located_in",
+      "object": "c0",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d33",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Nairobi iko huko Nairobi.",
+      "text_en": "University of Nairobi located in Nairobi.",
+      "subject": "o1",
+      "relation": "located_in",
+      "object": "c1",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d34",
+      "language": "sw",
+      "text": "Makumbusho ya Kitaifa iko huko Kampala.",
+      "text_en": "National Museum located in Kampala.",
+      "subject": "o2",
+      "relation": "located_in",
+      "object": "c2",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d35",
+      "language": "sw",
+      "text": "Shirika la Amani iko huko Mombasa.",
+      "text_en": "Peace Organization located in Mombasa.",
+      "subject": "o3",
+      "relation": "located_in",
+      "object": "c3",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d36",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Kampala iko huko Kigali.",
+      "text_en": "University of Kampala located in Kigali.",
+      "subject": "o4",
+      "relation": "located_in",
+      "object": "c4",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d37",
+      "language": "sw",
+      "text": "Chuo cha Ufundi iko huko Arusha.",
+      "text_en": "Technical College located in Arusha.",
+      "subject": "o5",
+      "relation": "located_in",
+      "object": "c5",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d38",
+      "language": "sw",
+      "text": "Jumuiya ya Wafanyabiashara iko huko Zanzibar.",
+      "text_en": "Business Association located in Zanzibar.",
+      "subject": "o6",
+      "relation": "located_in",
+      "object": "c6",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d39",
+      "language": "sw",
+      "text": "Kituo cha Utamaduni iko huko Dodoma.",
+      "text_en": "Cultural Center located in Dodoma.",
+      "subject": "o7",
+      "relation": "located_in",
+      "object": "c7",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d40",
+      "language": "sw",
+      "text": "Kitabu cha Bahari imehifadhiwa katika Chuo Kikuu cha Nairobi.",
+      "text_en": "Book of the Sea kept at University of Nairobi.",
+      "subject": "w0",
+      "relation": "kept_at",
+      "object": "o1",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d41",
+      "language": "sw",
+      "text": "Wimbo wa Amani imehifadhiwa katika Makumbusho ya Kitaifa.",
+      "text_en": "Song of Peace kept at National Museum.",
+      "subject": "w1",
+      "relation": "kept_at",
+      "object": "o2",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d42",
+      "language": "sw",
+      "text": "Hadithi za Mlima imehifadhiwa katika Shirika la Amani.",
+      "text_en": "Tales of the Mountain kept at Peace Organization.",
+      "subject": "w2",
+      "relation": "kept_at",
+      "object": "o3",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_d43",
+      "language": "sw",
+      "text": "Barua za Jioni imehifadhiwa katika Chuo Kikuu cha Kampala.",
+      "text_en": "Evening Letters kept at University of Kampala.",
+      "subject": "w3",
+      "relation": "kept_at",
+      "object": "o4",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "sw_x00_0",
+      "language": "sw",
+      "text": "Amina alifanya kazi katika Dar es Salaam.",
+      "text_en": "Amina worked at Dar es Salaam.",
+      "subject": "amina",
+      "relation": "worked_at",
+      "object": "c0",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x00_1",
+      "language": "sw",
+      "text": "Amina iko huko Dar es Salaam.",
+      "text_en": "Amina located in Dar es Salaam.",
+      "subject": "amina",
+      "relation": "located_in",
+      "object": "c0",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x01_0",
+      "language": "sw",
+      "text": "Amina imehifadhiwa katika Chuo Kikuu cha Dar es Salaam.",
+      "text_en": "Amina kept at University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "kept_at",
+      "object": "o0",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x01_1",
+      "language": "sw",
+      "text": "Amina alizaliwa huko Chuo Kikuu cha Dar es Salaam.",
+      "text_en": "Amina born in University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "o0",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x02_0",
+      "language": "sw",
+      "text": "Amina alifanya kazi katika Shirika la Amani.",
+      "text_en": "Amina worked at Peace Organization.",
+      "subject": "amina",
+      "relation": "worked_at",
+      "object": "o3",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x02_1",
+      "language": "sw",
+      "text": "Amina aliandika Shirika la Amani.",
+      "text_en": "Amina author of Peace Organization.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "o3",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x03_0",
+      "language": "sw",
+      "text": "Amina imehifadhiwa katika Kitabu cha Bahari.",
+      "text_en": "Amina kept at Book of the Sea.",
+      "subject": "amina",
+      "relation": "kept_at",
+      "object": "w0",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x03_1",
+      "language": "sw",
+      "text": "Amina iko huko Kitabu cha Bahari.",
+      "text_en": "Amina located in Book of the Sea.",
+      "subject": "amina",
+      "relation": "located_in",
+      "object": "w0",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x04_0",
+      "language": "sw",
+      "text": "Juma imehifadhiwa katika Nairobi.",
+      "text_en": "Juma kept at Nairobi.",
+      "subject": "juma",
+      "relation": "kept_at",
+      "object": "c1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x04_1",
+      "language": "sw",
+      "text": "Juma aliandika Nairobi.",
+      "text_en": "Juma author of Nairobi.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "c1",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x05_0",
+      "language": "sw",
+      "text": "Juma alianzisha Chuo Kikuu cha Nairobi.",
+      "text_en": "Juma founded University of Nairobi.",
+      "subject": "juma",
+      "relation": "founded",
+      "object": "o1",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x05_1",
+      "language": "sw",
+      "text": "Juma alizaliwa huko Chuo Kikuu cha Nairobi.",
+      "text_en": "Juma born in University of Nairobi.",
+      "subject": "juma",
+      "relation": "born_in",
+      "object": "o1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x06_0",
+      "language": "sw",
+      "text": "Juma imehifadhiwa katika Chuo Kikuu cha Kampala.",
+      "text_en": "Juma kept at University of Kampala.",
+      "subject": "juma",
+      "relation": "kept_at",
+      "object": "o4",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x06_1",
+      "language": "sw",
+      "text": "Juma alizaliwa huko Chuo Kikuu cha Kampala.",
+      "text_en": "Juma born in University of Kampala.",
+      "subject": "juma",
+      "relation": "born_in",
+      "object": "o4",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x07_0",
+      "language": "sw",
+      "text": "Juma alizaliwa huko Wimbo wa Amani.",
+      "text_en": "Juma born in Song of Peace.",
+      "subject": "juma",
+      "relation": "born_in",
+      "object": "w1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x07_1",
+      "language": "sw",
+      "text": "Juma alianzisha Wimbo wa Amani.",
+      "text_en": "Juma founded Song of Peace.",
+      "subject": "juma",
+      "relation": "founded",
+      "object": "w1",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x08_0",
+      "language": "sw",
+      "text": "Neema alifanya kazi katika Kampala.",
+      "text_en": "Neema worked at Kampala.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "c2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x08_1",
+      "language": "sw",
+      "text": "Neema aliandika Kampala.",
+      "text_en": "Neema author of Kampala.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "c2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x09_0",
+      "language": "sw",
+      "text": "Neema alizaliwa huko Makumbusho ya Kitaifa.",
+      "text_en": "Neema born in National Museum.",
+      "subject": "neema",
+      "relation": "born_in",
+      "object": "o2",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x09_1",
+      "language": "sw",
+      "text": "Neema aliandika Makumbusho ya Kitaifa.",
+      "text_en": "Neema author of National Museum.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "o2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x10_0",
+      "language": "sw",
+      "text": "Neema iko huko Chuo cha Ufundi.",
+      "text_en": "Neema located in Technical College.",
+      "subject": "neema",
+      "relation": "located_in",
+      "object": "o5",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x10_1",
+      "language": "sw",
+      "text": "Neema alifanya kazi katika Chuo cha Ufundi.",
+      "text_en": "Neema worked at Technical College.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "o5",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x11_0",
+      "language": "sw",
+      "text": "Neema iko huko Hadithi za Mlima.",
+      "text_en": "Neema located in Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "located_in",
+      "object": "w2",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x11_1",
+      "language": "sw",
+      "text": "Neema alianzisha Hadithi za Mlima.",
+      "text_en": "Neema founded Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "founded",
+      "object": "w2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x12_0",
+      "language": "sw",
+      "text": "Baraka iko huko Mombasa.",
+      "text_en": "Baraka located in Mombasa.",
+      "subject": "baraka",
+      "relation": "located_in",
+      "object": "c3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x12_1",
+      "language": "sw",
+      "text": "Baraka imehifadhiwa katika Mombasa.",
+      "text_en": "Baraka kept at Mombasa.",
+      "subject": "baraka",
+      "relation": "kept_at",
+      "object": "c3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x13_0",
+      "language": "sw",
+      "text": "Baraka aliandika Shirika la Amani.",
+      "text_en": "Baraka author of Peace Organization.",
+      "subject": "baraka",
+      "relation": "author_of",
+      "object": "o3",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x13_1",
+      "language": "sw",
+      "text": "Baraka alizaliwa huko Shirika la Amani.",
+      "text_en": "Baraka born in Peace Organization.",
+      "subject": "baraka",
+      "relation": "born_in",
+      "object": "o3",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x14_0",
+      "language": "sw",
+      "text": "Baraka iko huko Jumuiya ya Wafanyabiashara.",
+      "text_en": "Baraka located in Business Association.",
+      "subject": "baraka",
+      "relation": "located_in",
+      "object": "o6",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x14_1",
+      "language": "sw",
+      "text": "Baraka alizaliwa huko Jumuiya ya Wafanyabiashara.",
+      "text_en": "Baraka born in Business Association.",
+      "subject": "baraka",
+      "relation": "born_in",
+      "object": "o6",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x15_0",
+      "language": "sw",
+      "text": "Baraka imehifadhiwa katika Barua za Jioni.",
+      "text_en": "Baraka kept at Evening Letters.",
+      "subject": "baraka",
+      "relation": "kept_at",
+      "object": "w3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x15_1",
+      "language": "sw",
+      "text": "Baraka alianzisha Barua za Jioni.",
+      "text_en": "Baraka founded Evening Letters.",
+      "subject": "baraka",
+      "relation": "founded",
+      "object": "w3",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x16_0",
+      "language": "sw",
+      "text": "Zawadi iko huko Kigali.",
+      "text_en": "Zawadi located in Kigali.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "c4",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x16_1",
+      "language": "sw",
+      "text": "Zawadi aliandika Kigali.",
+      "text_en": "Zawadi author of Kigali.",
+      "subject": "zawadi",
+      "relation": "author_of",
+      "object": "c4",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x17_0",
+      "language": "sw",
+      "text": "Zawadi alianzisha Chuo Kikuu cha Kampala.",
+      "text_en": "Zawadi founded University of Kampala.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "o4",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x17_1",
+      "language": "sw",
+      "text": "Zawadi iko huko Chuo Kikuu cha Kampala.",
+      "text_en": "Zawadi located in University of Kampala.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "o4",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x18_0",
+      "language": "sw",
+      "text": "Zawadi alizaliwa huko Kituo cha Utamaduni.",
+      "text_en": "Zawadi born in Cultural Center.",
+      "subject": "zawadi",
+      "relation": "born_in",
+      "object": "o7",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x18_1",
+      "language": "sw",
+      "text": "Zawadi iko huko Kituo cha Utamaduni.",
+      "text_en": "Zawadi located in Cultural Center.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "o7",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x19_0",
+      "language": "sw",
+      "text": "Zawadi alianzisha Kitabu cha Bahari.",
+      "text_en": "Zawadi founded Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "w0",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x19_1",
+      "language": "sw",
+      "text": "Zawadi iko huko Kitabu cha Bahari.",
+      "text_en": "Zawadi located in Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "w0",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x20_0",
+      "language": "sw",
+      "text": "Haki aliandika Arusha.",
+      "text_en": "Haki author of Arusha.",
+      "subject": "haki",
+      "relation": "author_of",
+      "object": "c5",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x20_1",
+      "language": "sw",
+      "text": "Haki alifanya kazi katika Arusha.",
+      "text_en": "Haki worked at Arusha.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "c5",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x21_0",
+      "language": "sw",
+      "text": "Haki aliandika Chuo cha Ufundi.",
+      "text_en": "Haki author of Technical College.",
+      "subject": "haki",
+      "relation": "author_of",
+      "object": "o5",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x21_1",
+      "language": "sw",
+      "text": "Haki imehifadhiwa katika Chuo cha Ufundi.",
+      "text_en": "Haki kept at Technical College.",
+      "subject": "haki",
+      "relation": "kept_at",
+      "object": "o5",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x22_0",
+      "language": "sw",
+      "text": "Haki alizaliwa huko Chuo Kikuu cha Dar es Salaam.",
+      "text_en": "Haki born in University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "born_in",
+      "object": "o0",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x22_1",
+      "language": "sw",
+      "text": "Haki aliandika Chuo Kikuu cha Dar es Salaam.",
+      "text_en": "Haki author of University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "author_of",
+      "object": "o0",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x23_0",
+      "language": "sw",
+      "text": "Haki imehifadhiwa katika Wimbo wa Amani.",
+      "text_en": "Haki kept at Song of Peace.",
+      "subject": "haki",
+      "relation": "kept_at",
+      "object": "w1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x23_1",
+      "language": "sw",
+      "text": "Haki iko huko Wimbo wa Amani.",
+      "text_en": "Haki located in Song of Peace.",
+      "subject": "haki",
+      "relation": "located_in",
+      "object": "w1",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x24_0",
+      "language": "sw",
+      "text": "Sana aliandika Zanzibar.",
+      "text_en": "Sana author of Zanzibar.",
+      "subject": "sana",
+      "relation": "author_of",
+      "object": "c6",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x24_1",
+      "language": "sw",
+      "text": "Sana iko huko Zanzibar.",
+      "text_en": "Sana located in Zanzibar.",
+      "subject": "sana",
+      "relation": "located_in",
+      "object": "c6",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x25_0",
+      "language": "sw",
+      "text": "Sana aliandika Jumuiya ya Wafanyabiashara.",
+      "text_en": "Sana author of Business Association.",
+      "subject": "sana",
+      "relation": "author_of",
+      "object": "o6",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x25_1",
+      "language": "sw",
+      "text": "Sana imehifadhiwa katika Jumuiya ya Wafanyabiashara.",
+      "text_en": "Sana kept at Business Association.",
+      "subject": "sana",
+      "relation": "kept_at",
+      "object": "o6",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x26_0",
+      "language": "sw",
+      "text": "Sana imehifadhiwa katika Chuo Kikuu cha Nairobi.",
+      "text_en": "Sana kept at University of Nairobi.",
+      "subject": "sana",
+      "relation": "kept_at",
+      "object": "o1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x26_1",
+      "language": "sw",
+      "text": "Sana alizaliwa huko Chuo Kikuu cha Nairobi.",
+      "text_en": "Sana born in University of Nairobi.",
+      "subject": "sana",
+      "relation": "born_in",
+      "object": "o1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x27_0",
+      "language": "sw",
+      "text": "Sana imehifadhiwa katika Hadithi za Mlima.",
+      "text_en": "Sana kept at Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "kept_at",
+      "object": "w2",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x27_1",
+      "language": "sw",
+      "text": "Sana alifanya kazi katika Hadithi za Mlima.",
+      "text_en": "Sana worked at Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "worked_at",
+      "object": "w2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x28_0",
+      "language": "sw",
+      "text": "Tatu alianzisha Dodoma.",
+      "text_en": "Tatu founded Dodoma.",
+      "subject": "tatu",
+      "relation": "founded",
+      "object": "c7",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x28_1",
+      "language": "sw",
+      "text": "Tatu alifanya kazi katika Dodoma.",
+      "text_en": "Tatu worked at Dodoma.",
+      "subject": "tatu",
+      "relation": "worked_at",
+      "object": "c7",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x29_0",
+      "language": "sw",
+      "text": "Tatu imehifadhiwa katika Kituo cha Utamaduni.",
+      "text_en": "Tatu kept at Cultural Center.",
+      "subject": "tatu",
+      "relation": "kept_at",
+      "object": "o7",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x29_1",
+      "language": "sw",
+      "text": "Tatu alizaliwa huko Kituo cha Utamaduni.",
+      "text_en": "Tatu born in Cultural Center.",
+      "subject": "tatu",
+      "relation": "born_in",
+      "object": "o7",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x30_0",
+      "language": "sw",
+      "text": "Tatu imehifadhiwa katika Makumbusho ya Kitaifa.",
+      "text_en": "Tatu kept at National Museum.",
+      "subject": "tatu",
+      "relation": "kept_at",
+      "object": "o2",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x30_1",
+      "language": "sw",
+      "text": "Tatu aliandika Makumbusho ya Kitaifa.",
+      "text_en": "Tatu author of National Museum.",
+      "subject": "tatu",
+      "relation": "author_of",
+      "object": "o2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x31_0",
+      "language": "sw",
+      "text": "Tatu iko huko Barua za Jioni.",
+      "text_en": "Tatu located in Evening Letters.",
+      "subject": "tatu",
+      "relation": "located_in",
+      "object": "w3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x31_1",
+      "language": "sw",
+      "text": "Tatu alifanya kazi katika Barua za Jioni.",
+      "text_en": "Tatu worked at Evening Letters.",
+      "subject": "tatu",
+      "relation": "worked_at",
+      "object": "w3",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x32_0",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Dar es Salaam aliandika Dar es Salaam.",
+      "text_en": "University of Dar es Salaam author of Dar es Salaam.",
+      "subject": "o0",
+      "relation": "author_of",
+      "object": "c0",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x32_1",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Dar es Salaam alifanya kazi katika Dar es Salaam.",
+      "text_en": "University of Dar es Salaam worked at Dar es Salaam.",
+      "subject": "o0",
+      "relation": "worked_at",
+      "object": "c0",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x33_0",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Nairobi alizaliwa huko Nairobi.",
+      "text_en": "University of Nairobi born in Nairobi.",
+      "subject": "o1",
+      "relation": "born_in",
+      "object": "c1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x33_1",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Nairobi aliandika Nairobi.",
+      "text_en": "University of Nairobi author of Nairobi.",
+      "subject": "o1",
+      "relation": "author_of",
+      "object": "c1",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x34_0",
+      "language": "sw",
+      "text": "Makumbusho ya Kitaifa aliandika Kampala.",
+      "text_en": "National Museum author of Kampala.",
+      "subject": "o2",
+      "relation": "author_of",
+      "object": "c2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x34_1",
+      "language": "sw",
+      "text": "Makumbusho ya Kitaifa alianzisha Kampala.",
+      "text_en": "National Museum founded Kampala.",
+      "subject": "o2",
+      "relation": "founded",
+      "object": "c2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x35_0",
+      "language": "sw",
+      "text": "Shirika la Amani imehifadhiwa katika Mombasa.",
+      "text_en": "Peace Organization kept at Mombasa.",
+      "subject": "o3",
+      "relation": "kept_at",
+      "object": "c3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x35_1",
+      "language": "sw",
+      "text": "Shirika la Amani aliandika Mombasa.",
+      "text_en": "Peace Organization author of Mombasa.",
+      "subject": "o3",
+      "relation": "author_of",
+      "object": "c3",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x36_0",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Kampala alianzisha Kigali.",
+      "text_en": "University of Kampala founded Kigali.",
+      "subject": "o4",
+      "relation": "founded",
+      "object": "c4",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x36_1",
+      "language": "sw",
+      "text": "Chuo Kikuu cha Kampala aliandika Kigali.",
+      "text_en": "University of Kampala author of Kigali.",
+      "subject": "o4",
+      "relation": "author_of",
+      "object": "c4",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x37_0",
+      "language": "sw",
+      "text": "Chuo cha Ufundi aliandika Arusha.",
+      "text_en": "Technical College author of Arusha.",
+      "subject": "o5",
+      "relation": "author_of",
+      "object": "c5",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x37_1",
+      "language": "sw",
+      "text": "Chuo cha Ufundi imehifadhiwa katika Arusha.",
+      "text_en": "Technical College kept at Arusha.",
+      "subject": "o5",
+      "relation": "kept_at",
+      "object": "c5",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x38_0",
+      "language": "sw",
+      "text": "Jumuiya ya Wafanyabiashara alifanya kazi katika Zanzibar.",
+      "text_en": "Business Association worked at Zanzibar.",
+      "subject": "o6",
+      "relation": "worked_at",
+      "object": "c6",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x38_1",
+      "language": "sw",
+      "text": "Jumuiya ya Wafanyabiashara alianzisha Zanzibar.",
+      "text_en": "Business Association founded Zanzibar.",
+      "subject": "o6",
+      "relation": "founded",
+      "object": "c6",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x39_0",
+      "language": "sw",
+      "text": "Kituo cha Utamaduni alianzisha Dodoma.",
+      "text_en": "Cultural Center founded Dodoma.",
+      "subject": "o7",
+      "relation": "founded",
+      "object": "c7",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x39_1",
+      "language": "sw",
+      "text": "Kituo cha Utamaduni alizaliwa huko Dodoma.",
+      "text_en": "Cultural Center born in Dodoma.",
+      "subject": "o7",
+      "relation": "born_in",
+      "object": "c7",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x40_0",
+      "language": "sw",
+      "text": "Kitabu cha Bahari alizaliwa huko Chuo Kikuu cha Nairobi.",
+      "text_en": "Book of the Sea born in University of Nairobi.",
+      "subject": "w0",
+      "relation": "born_in",
+      "object": "o1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x40_1",
+      "language": "sw",
+      "text": "Kitabu cha Bahari alifanya kazi katika Chuo Kikuu cha Nairobi.",
+      "text_en": "Book of the Sea worked at University of Nairobi.",
+      "subject": "w0",
+      "relation": "worked_at",
+      "object": "o1",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x41_0",
+      "language": "sw",
+      "text": "Wimbo wa Amani aliandika Makumbusho ya Kitaifa.",
+      "text_en": "Song of Peace author of National Museum.",
+      "subject": "w1",
+      "relation": "author_of",
+      "object": "o2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x41_1",
+      "language": "sw",
+      "text": "Wimbo wa Amani iko huko Makumbusho ya Kitaifa.",
+      "text_en": "Song of Peace located in National Museum.",
+      "subject": "w1",
+      "relation": "located_in",
+      "object": "o2",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x42_0",
+      "language": "sw",
+      "text": "Hadithi za Mlima aliandika Shirika la Amani.",
+      "text_en": "Tales of the Mountain author of Peace Organization.",
+      "subject": "w2",
+      "relation": "author_of",
+      "object": "o3",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x42_1",
+      "language": "sw",
+      "text": "Hadithi za Mlima iko huko Shirika la Amani.",
+      "text_en": "Tales of the Mountain located in Peace Organization.",
+      "subject": "w2",
+      "relation": "located_in",
+      "object": "o3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x43_0",
+      "language": "sw",
+      "text": "Barua za Jioni alianzisha Chuo Kikuu cha Kampala.",
+      "text_en": "Evening Letters founded University of Kampala.",
+      "subject": "w3",
+      "relation": "founded",
+      "object": "o4",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "sw_x43_1",
+      "language": "sw",
+      "text": "Barua za Jioni alifanya kazi katika Chuo Kikuu cha Kampala.",
+      "text_en": "Evening Letters worked at University of Kampala.",
+      "subject": "w3",
+      "relation": "worked_at",
+      "object": "o4",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_d00",
+      "language": "bn",
+      "text": "আমিনা ঢাকা-এ জন্মগ্রহণ করেন।",
+      "text_en": "Amina born in Dar es Salaam.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "c0",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d01",
+      "language": "bn",
+      "text": "আমিনা ঢাকা বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Amina worked at University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "worked_at",
+      "object": "o0",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d02",
+      "language": "bn",
+      "text": "আমিনা শান্তি সংস্থা প্রতিষ্ঠা করেন।",
+      "text_en": "Amina founded Peace Organization.",
+      "subject": "amina",
+      "relation": "founded",
+      "object": "o3",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d03",
+      "language": "bn",
+      "text": "আমিনা সমুদ্রের গল্প রচনা করেন।",
+      "text_en": "Amina author of Book of the Sea.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "w0",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d04",
+      "language": "bn",
+      "text": "জুমা চট্টগ্রাম-এ জন্মগ্রহণ করেন।",
+      "text_en": "Juma born in Nairobi.",
+      "subject": "juma",
+      "relation": "born_in",
+      "object": "c1",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d05",
+      "language": "bn",
+      "text": "জুমা চট্টগ্রাম বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Juma worked at University of Nairobi.",
+      "subject": "juma",
+      "relation": "worked_at",
+      "object": "o1",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d06",
+      "language": "bn",
+      "text": "জুমা সিলেট বিশ্ববিদ্যালয় প্রতিষ্ঠা করেন।",
+      "text_en": "Juma founded University of Kampala.",
+      "subject": "juma",
+      "relation": "founded",
+      "object": "o4",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d07",
+      "language": "bn",
+      "text": "জুমা আলোর গান রচনা করেন।",
+      "text_en": "Juma author of Song of Peace.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "w1",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d08",
+      "language": "bn",
+      "text": "নীমা সিলেট-এ জন্মগ্রহণ করেন।",
+      "text_en": "Neema born in Kampala.",
+      "subject": "neema",
+      "relation": "born_in",
+      "object": "c2",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d09",
+      "language": "bn",
+      "text": "নীমা বাংলা একাডেমি-এ কাজ করেছেন।",
+      "text_en": "Neema worked at National Museum.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "o2",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d10",
+      "language": "bn",
+      "text": "নীমা রাজশাহী বিশ্ববিদ্যালয় প্রতিষ্ঠা করেন।",
+      "text_en": "Neema founded Technical College.",
+      "subject": "neema",
+      "relation": "founded",
+      "object": "o5",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d11",
+      "language": "bn",
+      "text": "নীমা পাহাড়ের কথা রচনা করেন।",
+      "text_en": "Neema author of Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "w2",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d12",
+      "language": "bn",
+      "text": "বারাকা রাজশাহী-এ জন্মগ্রহণ করেন।",
+      "text_en": "Baraka born in Mombasa.",
+      "subject": "baraka",
+      "relation": "born_in",
+      "object": "c3",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d13",
+      "language": "bn",
+      "text": "বারাকা শান্তি সংস্থা-এ কাজ করেছেন।",
+      "text_en": "Baraka worked at Peace Organization.",
+      "subject": "baraka",
+      "relation": "worked_at",
+      "object": "o3",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d14",
+      "language": "bn",
+      "text": "বারাকা জাতীয় জাদুঘর প্রতিষ্ঠা করেন।",
+      "text_en": "Baraka founded Business Association.",
+      "subject": "baraka",
+      "relation": "founded",
+      "object": "o6",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d15",
+      "language": "bn",
+      "text": "বারাকা সন্ধ্যার চিঠি রচনা করেন।",
+      "text_en": "Baraka author of Evening Letters.",
+      "subject": "baraka",
+      "relation": "author_of",
+      "object": "w3",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d16",
+      "language": "bn",
+      "text": "জওয়াদি খুলনা-এ জন্মগ্রহণ করেন।",
+      "text_en": "Zawadi born in Kigali.",
+      "subject": "zawadi",
+      "relation": "born_in",
+      "object": "c4",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d17",
+      "language": "bn",
+      "text": "জওয়াদি সিলেট বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Zawadi worked at University of Kampala.",
+      "subject": "zawadi",
+      "relation": "worked_at",
+      "object": "o4",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d18",
+      "language": "bn",
+      "text": "জওয়াদি কলা ভবন প্রতিষ্ঠা করেন।",
+      "text_en": "Zawadi founded Cultural Center.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "o7",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d19",
+      "language": "bn",
+      "text": "জওয়াদি সমুদ্রের গল্প রচনা করেন।",
+      "text_en": "Zawadi author of Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "author_of",
+      "object": "w0",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d20",
+      "language": "bn",
+      "text": "হাকি বরিশাল-এ জন্মগ্রহণ করেন।",
+      "text_en": "Haki born in Arusha.",
+      "subject": "haki",
+      "relation": "born_in",
+      "object": "c5",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d21",
+      "language": "bn",
+      "text": "হাকি রাজশাহী বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Haki worked at Technical College.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "o5",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d22",
+      "language": "bn",
+      "text": "হাকি ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠা করেন।",
+      "text_en": "Haki founded University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "founded",
+      "object": "o0",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d23",
+      "language": "bn",
+      "text": "হাকি আলোর গান রচনা করেন।",
+      "text_en": "Haki author of Song of Peace.",
+      "subject": "haki",
+      "relation": "author_of",
+      "object": "w1",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d24",
+      "language": "bn",
+      "text": "সানা রংপুর-এ জন্মগ্রহণ করেন।",
+      "text_en": "Sana born in Zanzibar.",
+      "subject": "sana",
+      "relation": "born_in",
+      "object": "c6",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d25",
+      "language": "bn",
+      "text": "সানা জাতীয় জাদুঘর-এ কাজ করেছেন।",
+      "text_en": "Sana worked at Business Association.",
+      "subject": "sana",
+      "relation": "worked_at",
+      "object": "o6",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d26",
+      "language": "bn",
+      "text": "সানা চট্টগ্রাম বিশ্ববিদ্যালয় প্রতিষ্ঠা করেন।",
+      "text_en": "Sana founded University of Nairobi.",
+      "subject": "sana",
+      "relation": "founded",
+      "object": "o1",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d27",
+      "language": "bn",
+      "text": "সানা পাহাড়ের কথা রচনা করেন।",
+      "text_en": "Sana author of Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "author_of",
+      "object": "w2",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d28",
+      "language": "bn",
+      "text": "তাতু ময়মনসিংহ-এ জন্মগ্রহণ করেন।",
+      "text_en": "Tatu born in Dodoma.",
+      "subject": "tatu",
+      "relation": "born_in",
+      "object": "c7",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d29",
+      "language": "bn",
+      "text": "তাতু কলা ভবন-এ কাজ করেছেন।",
+      "text_en": "Tatu worked at Cultural Center.",
+      "subject": "tatu",
+      "relation": "worked_at",
+      "object": "o7",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d30",
+      "language": "bn",
+      "text": "তাতু বাংলা একাডেমি প্রতিষ্ঠা করেন।",
+      "text_en": "Tatu founded National Museum.",
+      "subject": "tatu",
+      "relation": "founded",
+      "object": "o2",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d31",
+      "language": "bn",
+      "text": "তাতু সন্ধ্যার চিঠি রচনা করেন।",
+      "text_en": "Tatu author of Evening Letters.",
+      "subject": "tatu",
+      "relation": "author_of",
+      "object": "w3",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d32",
+      "language": "bn",
+      "text": "ঢাকা বিশ্ববিদ্যালয় ঢাকা-এ অবস্থিত।",
+      "text_en": "University of Dar es Salaam located in Dar es Salaam.",
+      "subject": "o0",
+      "relation": "located_in",
+      "object": "c0",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d33",
+      "language": "bn",
+      "text": "চট্টগ্রাম বিশ্ববিদ্যালয় চট্টগ্রাম-এ অবস্থিত।",
+      "text_en": "University of Nairobi located in Nairobi.",
+      "subject": "o1",
+      "relation": "located_in",
+      "object": "c1",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d34",
+      "language": "bn",
+      "text": "বাংলা একাডেমি সিলেট-এ অবস্থিত।",
+      "text_en": "National Museum located in Kampala.",
+      "subject": "o2",
+      "relation": "located_in",
+      "object": "c2",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d35",
+      "language": "bn",
+      "text": "শান্তি সংস্থা রাজশাহী-এ অবস্থিত।",
+      "text_en": "Peace Organization located in Mombasa.",
+      "subject": "o3",
+      "relation": "located_in",
+      "object": "c3",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d36",
+      "language": "bn",
+      "text": "সিলেট বিশ্ববিদ্যালয় খুলনা-এ অবস্থিত।",
+      "text_en": "University of Kampala located in Kigali.",
+      "subject": "o4",
+      "relation": "located_in",
+      "object": "c4",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d37",
+      "language": "bn",
+      "text": "রাজশাহী বিশ্ববিদ্যালয় বরিশাল-এ অবস্থিত।",
+      "text_en": "Technical College located in Arusha.",
+      "subject": "o5",
+      "relation": "located_in",
+      "object": "c5",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d38",
+      "language": "bn",
+      "text": "জাতীয় জাদুঘর রংপুর-এ অবস্থিত।",
+      "text_en": "Business Association located in Zanzibar.",
+      "subject": "o6",
+      "relation": "located_in",
+      "object": "c6",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d39",
+      "language": "bn",
+      "text": "কলা ভবন ময়মনসিংহ-এ অবস্থিত।",
+      "text_en": "Cultural Center located in Dodoma.",
+      "subject": "o7",
+      "relation": "located_in",
+      "object": "c7",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d40",
+      "language": "bn",
+      "text": "সমুদ্রের গল্প চট্টগ্রাম বিশ্ববিদ্যালয়-এ সংরক্ষিত আছে।",
+      "text_en": "Book of the Sea kept at University of Nairobi.",
+      "subject": "w0",
+      "relation": "kept_at",
+      "object": "o1",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d41",
+      "language": "bn",
+      "text": "আলোর গান বাংলা একাডেমি-এ সংরক্ষিত আছে।",
+      "text_en": "Song of Peace kept at National Museum.",
+      "subject": "w1",
+      "relation": "kept_at",
+      "object": "o2",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d42",
+      "language": "bn",
+      "text": "পাহাড়ের কথা শান্তি সংস্থা-এ সংরক্ষিত আছে।",
+      "text_en": "Tales of the Mountain kept at Peace Organization.",
+      "subject": "w2",
+      "relation": "kept_at",
+      "object": "o3",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_d43",
+      "language": "bn",
+      "text": "সন্ধ্যার চিঠি সিলেট বিশ্ববিদ্যালয়-এ সংরক্ষিত আছে।",
+      "text_en": "Evening Letters kept at University of Kampala.",
+      "subject": "w3",
+      "relation": "kept_at",
+      "object": "o4",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "bn_x00_0",
+      "language": "bn",
+      "text": "আমিনা ঢাকা-এ অবস্থিত।",
+      "text_en": "Amina located in Dar es Salaam.",
+      "subject": "amina",
+      "relation": "located_in",
+      "object": "c0",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x00_1",
+      "language": "bn",
+      "text": "আমিনা ঢাকা রচনা করেন।",
+      "text_en": "Amina author of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "c0",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x01_0",
+      "language": "bn",
+      "text": "আমিনা ঢাকা বিশ্ববিদ্যালয় রচনা করেন।",
+      "text_en": "Amina author of University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "o0",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x01_1",
+      "language": "bn",
+      "text": "আমিনা ঢাকা বিশ্ববিদ্যালয়-এ সংরক্ষিত আছে।",
+      "text_en": "Amina kept at University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "kept_at",
+      "object": "o0",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x02_0",
+      "language": "bn",
+      "text": "আমিনা শান্তি সংস্থা রচনা করেন।",
+      "text_en": "Amina author of Peace Organization.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "o3",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x02_1",
+      "language": "bn",
+      "text": "আমিনা শান্তি সংস্থা-এ জন্মগ্রহণ করেন।",
+      "text_en": "Amina born in Peace Organization.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "o3",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x03_0",
+      "language": "bn",
+      "text": "আমিনা সমুদ্রের গল্প প্রতিষ্ঠা করেন।",
+      "text_en": "Amina founded Book of the Sea.",
+      "subject": "amina",
+      "relation": "founded",
+      "object": "w0",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x03_1",
+      "language": "bn",
+      "text": "আমিনা সমুদ্রের গল্প-এ সংরক্ষিত আছে।",
+      "text_en": "Amina kept at Book of the Sea.",
+      "subject": "amina",
+      "relation": "kept_at",
+      "object": "w0",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x04_0",
+      "language": "bn",
+      "text": "জুমা চট্টগ্রাম রচনা করেন।",
+      "text_en": "Juma author of Nairobi.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "c1",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x04_1",
+      "language": "bn",
+      "text": "জুমা চট্টগ্রাম-এ কাজ করেছেন।",
+      "text_en": "Juma worked at Nairobi.",
+      "subject": "juma",
+      "relation": "worked_at",
+      "object": "c1",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x05_0",
+      "language": "bn",
+      "text": "জুমা চট্টগ্রাম বিশ্ববিদ্যালয় রচনা করেন।",
+      "text_en": "Juma author of University of Nairobi.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "o1",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x05_1",
+      "language": "bn",
+      "text": "জুমা চট্টগ্রাম বিশ্ববিদ্যালয়-এ অবস্থিত।",
+      "text_en": "Juma located in University of Nairobi.",
+      "subject": "juma",
+      "relation": "located_in",
+      "object": "o1",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x06_0",
+      "language": "bn",
+      "text": "জুমা সিলেট বিশ্ববিদ্যালয় রচনা করেন।",
+      "text_en": "Juma author of University of Kampala.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "o4",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x06_1",
+      "language": "bn",
+      "text": "জুমা সিলেট বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Juma worked at University of Kampala.",
+      "subject": "juma",
+      "relation": "worked_at",
+      "object": "o4",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x07_0",
+      "language": "bn",
+      "text": "জুমা আলোর গান-এ অবস্থিত।",
+      "text_en": "Juma located in Song of Peace.",
+      "subject": "juma",
+      "relation": "located_in",
+      "object": "w1",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x07_1",
+      "language": "bn",
+      "text": "জুমা আলোর গান-এ সংরক্ষিত আছে।",
+      "text_en": "Juma kept at Song of Peace.",
+      "subject": "juma",
+      "relation": "kept_at",
+      "object": "w1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x08_0",
+      "language": "bn",
+      "text": "নীমা সিলেট-এ কাজ করেছেন।",
+      "text_en": "Neema worked at Kampala.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "c2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x08_1",
+      "language": "bn",
+      "text": "নীমা সিলেট-এ অবস্থিত।",
+      "text_en": "Neema located in Kampala.",
+      "subject": "neema",
+      "relation": "located_in",
+      "object": "c2",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x09_0",
+      "language": "bn",
+      "text": "নীমা বাংলা একাডেমি রচনা করেন।",
+      "text_en": "Neema author of National Museum.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "o2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x09_1",
+      "language": "bn",
+      "text": "নীমা বাংলা একাডেমি-এ অবস্থিত।",
+      "text_en": "Neema located in National Museum.",
+      "subject": "neema",
+      "relation": "located_in",
+      "object": "o2",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x10_0",
+      "language": "bn",
+      "text": "নীমা রাজশাহী বিশ্ববিদ্যালয়-এ জন্মগ্রহণ করেন।",
+      "text_en": "Neema born in Technical College.",
+      "subject": "neema",
+      "relation": "born_in",
+      "object": "o5",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x10_1",
+      "language": "bn",
+      "text": "নীমা রাজশাহী বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Neema worked at Technical College.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "o5",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x11_0",
+      "language": "bn",
+      "text": "নীমা পাহাড়ের কথা-এ অবস্থিত।",
+      "text_en": "Neema located in Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "located_in",
+      "object": "w2",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x11_1",
+      "language": "bn",
+      "text": "নীমা পাহাড়ের কথা-এ কাজ করেছেন।",
+      "text_en": "Neema worked at Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "w2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x12_0",
+      "language": "bn",
+      "text": "বারাকা রাজশাহী রচনা করেন।",
+      "text_en": "Baraka author of Mombasa.",
+      "subject": "baraka",
+      "relation": "author_of",
+      "object": "c3",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x12_1",
+      "language": "bn",
+      "text": "বারাকা রাজশাহী-এ কাজ করেছেন।",
+      "text_en": "Baraka worked at Mombasa.",
+      "subject": "baraka",
+      "relation": "worked_at",
+      "object": "c3",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x13_0",
+      "language": "bn",
+      "text": "বারাকা শান্তি সংস্থা-এ জন্মগ্রহণ করেন।",
+      "text_en": "Baraka born in Peace Organization.",
+      "subject": "baraka",
+      "relation": "born_in",
+      "object": "o3",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x13_1",
+      "language": "bn",
+      "text": "বারাকা শান্তি সংস্থা-এ সংরক্ষিত আছে।",
+      "text_en": "Baraka kept at Peace Organization.",
+      "subject": "baraka",
+      "relation": "kept_at",
+      "object": "o3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x14_0",
+      "language": "bn",
+      "text": "বারাকা জাতীয় জাদুঘর রচনা করেন।",
+      "text_en": "Baraka author of Business Association.",
+      "subject": "baraka",
+      "relation": "author_of",
+      "object": "o6",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x14_1",
+      "language": "bn",
+      "text": "বারাকা জাতীয় জাদুঘর-এ জন্মগ্রহণ করেন।",
+      "text_en": "Baraka born in Business Association.",
+      "subject": "baraka",
+      "relation": "born_in",
+      "object": "o6",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x15_0",
+      "language": "bn",
+      "text": "বারাকা সন্ধ্যার চিঠি-এ সংরক্ষিত আছে।",
+      "text_en": "Baraka kept at Evening Letters.",
+      "subject": "baraka",
+      "relation": "kept_at",
+      "object": "w3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x15_1",
+      "language": "bn",
+      "text": "বারাকা সন্ধ্যার চিঠি-এ কাজ করেছেন।",
+      "text_en": "Baraka worked at Evening Letters.",
+      "subject": "baraka",
+      "relation": "worked_at",
+      "object": "w3",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x16_0",
+      "language": "bn",
+      "text": "জওয়াদি খুলনা প্রতিষ্ঠা করেন।",
+      "text_en": "Zawadi founded Kigali.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "c4",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x16_1",
+      "language": "bn",
+      "text": "জওয়াদি খুলনা-এ কাজ করেছেন।",
+      "text_en": "Zawadi worked at Kigali.",
+      "subject": "zawadi",
+      "relation": "worked_at",
+      "object": "c4",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x17_0",
+      "language": "bn",
+      "text": "জওয়াদি সিলেট বিশ্ববিদ্যালয়-এ সংরক্ষিত আছে।",
+      "text_en": "Zawadi kept at University of Kampala.",
+      "subject": "zawadi",
+      "relation": "kept_at",
+      "object": "o4",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x17_1",
+      "language": "bn",
+      "text": "জওয়াদি সিলেট বিশ্ববিদ্যালয়-এ জন্মগ্রহণ করেন।",
+      "text_en": "Zawadi born in University of Kampala.",
+      "subject": "zawadi",
+      "relation": "born_in",
+      "object": "o4",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x18_0",
+      "language": "bn",
+      "text": "জওয়াদি কলা ভবন-এ সংরক্ষিত আছে।",
+      "text_en": "Zawadi kept at Cultural Center.",
+      "subject": "zawadi",
+      "relation": "kept_at",
+      "object": "o7",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x18_1",
+      "language": "bn",
+      "text": "জওয়াদি কলা ভবন-এ অবস্থিত।",
+      "text_en": "Zawadi located in Cultural Center.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "o7",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x19_0",
+      "language": "bn",
+      "text": "জওয়াদি সমুদ্রের গল্প প্রতিষ্ঠা করেন।",
+      "text_en": "Zawadi founded Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "w0",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x19_1",
+      "language": "bn",
+      "text": "জওয়াদি সমুদ্রের গল্প-এ কাজ করেছেন।",
+      "text_en": "Zawadi worked at Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "worked_at",
+      "object": "w0",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x20_0",
+      "language": "bn",
+      "text": "হাকি বরিশাল-এ কাজ করেছেন।",
+      "text_en": "Haki worked at Arusha.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "c5",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x20_1",
+      "language": "bn",
+      "text": "হাকি বরিশাল-এ অবস্থিত।",
+      "text_en": "Haki located in Arusha.",
+      "subject": "haki",
+      "relation": "located_in",
+      "object": "c5",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x21_0",
+      "language": "bn",
+      "text": "হাকি রাজশাহী বিশ্ববিদ্যালয়-এ সংরক্ষিত আছে।",
+      "text_en": "Haki kept at Technical College.",
+      "subject": "haki",
+      "relation": "kept_at",
+      "object": "o5",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x21_1",
+      "language": "bn",
+      "text": "হাকি রাজশাহী বিশ্ববিদ্যালয় রচনা করেন।",
+      "text_en": "Haki author of Technical College.",
+      "subject": "haki",
+      "relation": "author_of",
+      "object": "o5",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x22_0",
+      "language": "bn",
+      "text": "হাকি ঢাকা বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Haki worked at University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "o0",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x22_1",
+      "language": "bn",
+      "text": "হাকি ঢাকা বিশ্ববিদ্যালয়-এ সংরক্ষিত আছে।",
+      "text_en": "Haki kept at University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "kept_at",
+      "object": "o0",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x23_0",
+      "language": "bn",
+      "text": "হাকি আলোর গান-এ অবস্থিত।",
+      "text_en": "Haki located in Song of Peace.",
+      "subject": "haki",
+      "relation": "located_in",
+      "object": "w1",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x23_1",
+      "language": "bn",
+      "text": "হাকি আলোর গান-এ কাজ করেছেন।",
+      "text_en": "Haki worked at Song of Peace.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "w1",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x24_0",
+      "language": "bn",
+      "text": "সানা রংপুর-এ সংরক্ষিত আছে।",
+      "text_en": "Sana kept at Zanzibar.",
+      "subject": "sana",
+      "relation": "kept_at",
+      "object": "c6",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x24_1",
+      "language": "bn",
+      "text": "সানা রংপুর-এ অবস্থিত।",
+      "text_en": "Sana located in Zanzibar.",
+      "subject": "sana",
+      "relation": "located_in",
+      "object": "c6",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x25_0",
+      "language": "bn",
+      "text": "সানা জাতীয় জাদুঘর-এ জন্মগ্রহণ করেন।",
+      "text_en": "Sana born in Business Association.",
+      "subject": "sana",
+      "relation": "born_in",
+      "object": "o6",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x25_1",
+      "language": "bn",
+      "text": "সানা জাতীয় জাদুঘর রচনা করেন।",
+      "text_en": "Sana author of Business Association.",
+      "subject": "sana",
+      "relation": "author_of",
+      "object": "o6",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x26_0",
+      "language": "bn",
+      "text": "সানা চট্টগ্রাম বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Sana worked at University of Nairobi.",
+      "subject": "sana",
+      "relation": "worked_at",
+      "object": "o1",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x26_1",
+      "language": "bn",
+      "text": "সানা চট্টগ্রাম বিশ্ববিদ্যালয়-এ সংরক্ষিত আছে।",
+      "text_en": "Sana kept at University of Nairobi.",
+      "subject": "sana",
+      "relation": "kept_at",
+      "object": "o1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x27_0",
+      "language": "bn",
+      "text": "সানা পাহাড়ের কথা-এ সংরক্ষিত আছে।",
+      "text_en": "Sana kept at Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "kept_at",
+      "object": "w2",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x27_1",
+      "language": "bn",
+      "text": "সানা পাহাড়ের কথা প্রতিষ্ঠা করেন।",
+      "text_en": "Sana founded Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "founded",
+      "object": "w2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x28_0",
+      "language": "bn",
+      "text": "তাতু ময়মনসিংহ-এ সংরক্ষিত আছে।",
+      "text_en": "Tatu kept at Dodoma.",
+      "subject": "tatu",
+      "relation": "kept_at",
+      "object": "c7",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x28_1",
+      "language": "bn",
+      "text": "তাতু ময়মনসিংহ রচনা করেন।",
+      "text_en": "Tatu author of Dodoma.",
+      "subject": "tatu",
+      "relation": "author_of",
+      "object": "c7",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x29_0",
+      "language": "bn",
+      "text": "তাতু কলা ভবন রচনা করেন।",
+      "text_en": "Tatu author of Cultural Center.",
+      "subject": "tatu",
+      "relation": "author_of",
+      "object": "o7",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x29_1",
+      "language": "bn",
+      "text": "তাতু কলা ভবন প্রতিষ্ঠা করেন।",
+      "text_en": "Tatu founded Cultural Center.",
+      "subject": "tatu",
+      "relation": "founded",
+      "object": "o7",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x30_0",
+      "language": "bn",
+      "text": "তাতু বাংলা একাডেমি-এ সংরক্ষিত আছে।",
+      "text_en": "Tatu kept at National Museum.",
+      "subject": "tatu",
+      "relation": "kept_at",
+      "object": "o2",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x30_1",
+      "language": "bn",
+      "text": "তাতু বাংলা একাডেমি-এ কাজ করেছেন।",
+      "text_en": "Tatu worked at National Museum.",
+      "subject": "tatu",
+      "relation": "worked_at",
+      "object": "o2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x31_0",
+      "language": "bn",
+      "text": "তাতু সন্ধ্যার চিঠি-এ অবস্থিত।",
+      "text_en": "Tatu located in Evening Letters.",
+      "subject": "tatu",
+      "relation": "located_in",
+      "object": "w3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x31_1",
+      "language": "bn",
+      "text": "তাতু সন্ধ্যার চিঠি-এ জন্মগ্রহণ করেন।",
+      "text_en": "Tatu born in Evening Letters.",
+      "subject": "tatu",
+      "relation": "born_in",
+      "object": "w3",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x32_0",
+      "language": "bn",
+      "text": "ঢাকা বিশ্ববিদ্যালয় ঢাকা-এ জন্মগ্রহণ করেন।",
+      "text_en": "University of Dar es Salaam born in Dar es Salaam.",
+      "subject": "o0",
+      "relation": "born_in",
+      "object": "c0",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x32_1",
+      "language": "bn",
+      "text": "ঢাকা বিশ্ববিদ্যালয় ঢাকা রচনা করেন।",
+      "text_en": "University of Dar es Salaam author of Dar es Salaam.",
+      "subject": "o0",
+      "relation": "author_of",
+      "object": "c0",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x33_0",
+      "language": "bn",
+      "text": "চট্টগ্রাম বিশ্ববিদ্যালয় চট্টগ্রাম-এ জন্মগ্রহণ করেন।",
+      "text_en": "University of Nairobi born in Nairobi.",
+      "subject": "o1",
+      "relation": "born_in",
+      "object": "c1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x33_1",
+      "language": "bn",
+      "text": "চট্টগ্রাম বিশ্ববিদ্যালয় চট্টগ্রাম-এ সংরক্ষিত আছে।",
+      "text_en": "University of Nairobi kept at Nairobi.",
+      "subject": "o1",
+      "relation": "kept_at",
+      "object": "c1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x34_0",
+      "language": "bn",
+      "text": "বাংলা একাডেমি সিলেট প্রতিষ্ঠা করেন।",
+      "text_en": "National Museum founded Kampala.",
+      "subject": "o2",
+      "relation": "founded",
+      "object": "c2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x34_1",
+      "language": "bn",
+      "text": "বাংলা একাডেমি সিলেট-এ সংরক্ষিত আছে।",
+      "text_en": "National Museum kept at Kampala.",
+      "subject": "o2",
+      "relation": "kept_at",
+      "object": "c2",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x35_0",
+      "language": "bn",
+      "text": "শান্তি সংস্থা রাজশাহী-এ জন্মগ্রহণ করেন।",
+      "text_en": "Peace Organization born in Mombasa.",
+      "subject": "o3",
+      "relation": "born_in",
+      "object": "c3",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x35_1",
+      "language": "bn",
+      "text": "শান্তি সংস্থা রাজশাহী-এ সংরক্ষিত আছে।",
+      "text_en": "Peace Organization kept at Mombasa.",
+      "subject": "o3",
+      "relation": "kept_at",
+      "object": "c3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x36_0",
+      "language": "bn",
+      "text": "সিলেট বিশ্ববিদ্যালয় খুলনা-এ সংরক্ষিত আছে।",
+      "text_en": "University of Kampala kept at Kigali.",
+      "subject": "o4",
+      "relation": "kept_at",
+      "object": "c4",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x36_1",
+      "language": "bn",
+      "text": "সিলেট বিশ্ববিদ্যালয় খুলনা রচনা করেন।",
+      "text_en": "University of Kampala author of Kigali.",
+      "subject": "o4",
+      "relation": "author_of",
+      "object": "c4",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x37_0",
+      "language": "bn",
+      "text": "রাজশাহী বিশ্ববিদ্যালয় বরিশাল প্রতিষ্ঠা করেন।",
+      "text_en": "Technical College founded Arusha.",
+      "subject": "o5",
+      "relation": "founded",
+      "object": "c5",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x37_1",
+      "language": "bn",
+      "text": "রাজশাহী বিশ্ববিদ্যালয় বরিশাল-এ সংরক্ষিত আছে।",
+      "text_en": "Technical College kept at Arusha.",
+      "subject": "o5",
+      "relation": "kept_at",
+      "object": "c5",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x38_0",
+      "language": "bn",
+      "text": "জাতীয় জাদুঘর রংপুর রচনা করেন।",
+      "text_en": "Business Association author of Zanzibar.",
+      "subject": "o6",
+      "relation": "author_of",
+      "object": "c6",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x38_1",
+      "language": "bn",
+      "text": "জাতীয় জাদুঘর রংপুর প্রতিষ্ঠা করেন।",
+      "text_en": "Business Association founded Zanzibar.",
+      "subject": "o6",
+      "relation": "founded",
+      "object": "c6",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x39_0",
+      "language": "bn",
+      "text": "কলা ভবন ময়মনসিংহ-এ জন্মগ্রহণ করেন।",
+      "text_en": "Cultural Center born in Dodoma.",
+      "subject": "o7",
+      "relation": "born_in",
+      "object": "c7",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x39_1",
+      "language": "bn",
+      "text": "কলা ভবন ময়মনসিংহ রচনা করেন।",
+      "text_en": "Cultural Center author of Dodoma.",
+      "subject": "o7",
+      "relation": "author_of",
+      "object": "c7",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x40_0",
+      "language": "bn",
+      "text": "সমুদ্রের গল্প চট্টগ্রাম বিশ্ববিদ্যালয়-এ অবস্থিত।",
+      "text_en": "Book of the Sea located in University of Nairobi.",
+      "subject": "w0",
+      "relation": "located_in",
+      "object": "o1",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x40_1",
+      "language": "bn",
+      "text": "সমুদ্রের গল্প চট্টগ্রাম বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Book of the Sea worked at University of Nairobi.",
+      "subject": "w0",
+      "relation": "worked_at",
+      "object": "o1",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x41_0",
+      "language": "bn",
+      "text": "আলোর গান বাংলা একাডেমি-এ কাজ করেছেন।",
+      "text_en": "Song of Peace worked at National Museum.",
+      "subject": "w1",
+      "relation": "worked_at",
+      "object": "o2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x41_1",
+      "language": "bn",
+      "text": "আলোর গান বাংলা একাডেমি রচনা করেন।",
+      "text_en": "Song of Peace author of National Museum.",
+      "subject": "w1",
+      "relation": "author_of",
+      "object": "o2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x42_0",
+      "language": "bn",
+      "text": "পাহাড়ের কথা শান্তি সংস্থা-এ অবস্থিত।",
+      "text_en": "Tales of the Mountain located in Peace Organization.",
+      "subject": "w2",
+      "relation": "located_in",
+      "object": "o3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x42_1",
+      "language": "bn",
+      "text": "পাহাড়ের কথা শান্তি সংস্থা প্রতিষ্ঠা করেন।",
+      "text_en": "Tales of the Mountain founded Peace Organization.",
+      "subject": "w2",
+      "relation": "founded",
+      "object": "o3",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x43_0",
+      "language": "bn",
+      "text": "সন্ধ্যার চিঠি সিলেট বিশ্ববিদ্যালয়-এ অবস্থিত।",
+      "text_en": "Evening Letters located in University of Kampala.",
+      "subject": "w3",
+      "relation": "located_in",
+      "object": "o4",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "bn_x43_1",
+      "language": "bn",
+      "text": "সন্ধ্যার চিঠি সিলেট বিশ্ববিদ্যালয়-এ কাজ করেছেন।",
+      "text_en": "Evening Letters worked at University of Kampala.",
+      "subject": "w3",
+      "relation": "worked_at",
+      "object": "o4",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_d00",
+      "language": "te",
+      "text": "అమీనా హైదరాబాద్ లో జన్మించారు.",
+      "text_en": "Amina born in Dar es Salaam.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "c0",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d01",
+      "language": "te",
+      "text": "అమీనా హైదరాబాద్ విశ్వవిద్యాలయం లో పనిచేశారు.",
+      "text_en": "Amina worked at University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "worked_at",
+      "object": "o0",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d02",
+      "language": "te",
+      "text": "అమీనా శాంతి సంస్థ ని స్థాపించారు.",
+      "text_en": "Amina founded Peace Organization.",
+      "subject": "amina",
+      "relation": "founded",
+      "object": "o3",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d03",
+      "language": "te",
+      "text": "అమీనా సముద్ర కథ ని రచించారు.",
+      "text_en": "Amina author of Book of the Sea.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "w0",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d04",
+      "language": "te",
+      "text": "జుమా చెన్నై లో జన్మించారు.",
+      "text_en": "Juma born in Nairobi.",
+      "subject": "juma",
+      "relation": "born_in",
+      "object": "c1",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d05",
+      "language": "te",
+      "text": "జుమా ఆంధ్ర విశ్వవిద్యాలయం లో పనిచేశారు.",
+      "text_en": "Juma worked at University of Nairobi.",
+      "subject": "juma",
+      "relation": "worked_at",
+      "object": "o1",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d06",
+      "language": "te",
+      "text": "జుమా ఉస్మానియా కళాశాల ని స్థాపించారు.",
+      "text_en": "Juma founded University of Kampala.",
+      "subject": "juma",
+      "relation": "founded",
+      "object": "o4",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d07",
+      "language": "te",
+      "text": "జుమా వెలుగు పాట ని రచించారు.",
+      "text_en": "Juma author of Song of Peace.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "w1",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d08",
+      "language": "te",
+      "text": "నీమా విశాఖపట్నం లో జన్మించారు.",
+      "text_en": "Neema born in Kampala.",
+      "subject": "neema",
+      "relation": "born_in",
+      "object": "c2",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d09",
+      "language": "te",
+      "text": "నీమా తెలుగు అకాడమీ లో పనిచేశారు.",
+      "text_en": "Neema worked at National Museum.",
+      "subject": "neema",
+      "relation": "worked_at",
+      "object": "o2",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d10",
+      "language": "te",
+      "text": "నీమా శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం ని స్థాపించారు.",
+      "text_en": "Neema founded Technical College.",
+      "subject": "neema",
+      "relation": "founded",
+      "object": "o5",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d11",
+      "language": "te",
+      "text": "నీమా కొండల కథ ని రచించారు.",
+      "text_en": "Neema author of Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "w2",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d12",
+      "language": "te",
+      "text": "బరాకా తిరుపతి లో జన్మించారు.",
+      "text_en": "Baraka born in Mombasa.",
+      "subject": "baraka",
+      "relation": "born_in",
+      "object": "c3",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d13",
+      "language": "te",
+      "text": "బరాకా శాంతి సంస్థ లో పనిచేశారు.",
+      "text_en": "Baraka worked at Peace Organization.",
+      "subject": "baraka",
+      "relation": "worked_at",
+      "object": "o3",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d14",
+      "language": "te",
+      "text": "బరాకా జాతీయ మ్యూజియం ని స్థాపించారు.",
+      "text_en": "Baraka founded Business Association.",
+      "subject": "baraka",
+      "relation": "founded",
+      "object": "o6",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d15",
+      "language": "te",
+      "text": "బరాకా సాయంత్రం ఉత్తరం ని రచించారు.",
+      "text_en": "Baraka author of Evening Letters.",
+      "subject": "baraka",
+      "relation": "author_of",
+      "object": "w3",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d16",
+      "language": "te",
+      "text": "జవాదీ విజయవాడ లో జన్మించారు.",
+      "text_en": "Zawadi born in Kigali.",
+      "subject": "zawadi",
+      "relation": "born_in",
+      "object": "c4",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d17",
+      "language": "te",
+      "text": "జవాదీ ఉస్మానియా కళాశాల లో పనిచేశారు.",
+      "text_en": "Zawadi worked at University of Kampala.",
+      "subject": "zawadi",
+      "relation": "worked_at",
+      "object": "o4",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d18",
+      "language": "te",
+      "text": "జవాదీ కళా భవనం ని స్థాపించారు.",
+      "text_en": "Zawadi founded Cultural Center.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "o7",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d19",
+      "language": "te",
+      "text": "జవాదీ సముద్ర కథ ని రచించారు.",
+      "text_en": "Zawadi author of Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "author_of",
+      "object": "w0",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d20",
+      "language": "te",
+      "text": "హాకీ గుంటూరు లో జన్మించారు.",
+      "text_en": "Haki born in Arusha.",
+      "subject": "haki",
+      "relation": "born_in",
+      "object": "c5",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d21",
+      "language": "te",
+      "text": "హాకీ శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం లో పనిచేశారు.",
+      "text_en": "Haki worked at Technical College.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "o5",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d22",
+      "language": "te",
+      "text": "హాకీ హైదరాబాద్ విశ్వవిద్యాలయం ని స్థాపించారు.",
+      "text_en": "Haki founded University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "founded",
+      "object": "o0",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d23",
+      "language": "te",
+      "text": "హాకీ వెలుగు పాట ని రచించారు.",
+      "text_en": "Haki author of Song of Peace.",
+      "subject": "haki",
+      "relation": "author_of",
+      "object": "w1",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d24",
+      "language": "te",
+      "text": "సానా వరంగల్ లో జన్మించారు.",
+      "text_en": "Sana born in Zanzibar.",
+      "subject": "sana",
+      "relation": "born_in",
+      "object": "c6",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d25",
+      "language": "te",
+      "text": "సానా జాతీయ మ్యూజియం లో పనిచేశారు.",
+      "text_en": "Sana worked at Business Association.",
+      "subject": "sana",
+      "relation": "worked_at",
+      "object": "o6",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d26",
+      "language": "te",
+      "text": "సానా ఆంధ్ర విశ్వవిద్యాలయం ని స్థాపించారు.",
+      "text_en": "Sana founded University of Nairobi.",
+      "subject": "sana",
+      "relation": "founded",
+      "object": "o1",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d27",
+      "language": "te",
+      "text": "సానా కొండల కథ ని రచించారు.",
+      "text_en": "Sana author of Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "author_of",
+      "object": "w2",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d28",
+      "language": "te",
+      "text": "తాతు కాకినాడ లో జన్మించారు.",
+      "text_en": "Tatu born in Dodoma.",
+      "subject": "tatu",
+      "relation": "born_in",
+      "object": "c7",
+      "gloss_en": "born",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d29",
+      "language": "te",
+      "text": "తాతు కళా భవనం లో పనిచేశారు.",
+      "text_en": "Tatu worked at Cultural Center.",
+      "subject": "tatu",
+      "relation": "worked_at",
+      "object": "o7",
+      "gloss_en": "work",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d30",
+      "language": "te",
+      "text": "తాతు తెలుగు అకాడమీ ని స్థాపించారు.",
+      "text_en": "Tatu founded National Museum.",
+      "subject": "tatu",
+      "relation": "founded",
+      "object": "o2",
+      "gloss_en": "found",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d31",
+      "language": "te",
+      "text": "తాతు సాయంత్రం ఉత్తరం ని రచించారు.",
+      "text_en": "Tatu author of Evening Letters.",
+      "subject": "tatu",
+      "relation": "author_of",
+      "object": "w3",
+      "gloss_en": "write",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d32",
+      "language": "te",
+      "text": "హైదరాబాద్ విశ్వవిద్యాలయం హైదరాబాద్ లో ఉంది.",
+      "text_en": "University of Dar es Salaam located in Dar es Salaam.",
+      "subject": "o0",
+      "relation": "located_in",
+      "object": "c0",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d33",
+      "language": "te",
+      "text": "ఆంధ్ర విశ్వవిద్యాలయం చెన్నై లో ఉంది.",
+      "text_en": "University of Nairobi located in Nairobi.",
+      "subject": "o1",
+      "relation": "located_in",
+      "object": "c1",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d34",
+      "language": "te",
+      "text": "తెలుగు అకాడమీ విశాఖపట్నం లో ఉంది.",
+      "text_en": "National Museum located in Kampala.",
+      "subject": "o2",
+      "relation": "located_in",
+      "object": "c2",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d35",
+      "language": "te",
+      "text": "శాంతి సంస్థ తిరుపతి లో ఉంది.",
+      "text_en": "Peace Organization located in Mombasa.",
+      "subject": "o3",
+      "relation": "located_in",
+      "object": "c3",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d36",
+      "language": "te",
+      "text": "ఉస్మానియా కళాశాల విజయవాడ లో ఉంది.",
+      "text_en": "University of Kampala located in Kigali.",
+      "subject": "o4",
+      "relation": "located_in",
+      "object": "c4",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d37",
+      "language": "te",
+      "text": "శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం గుంటూరు లో ఉంది.",
+      "text_en": "Technical College located in Arusha.",
+      "subject": "o5",
+      "relation": "located_in",
+      "object": "c5",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d38",
+      "language": "te",
+      "text": "జాతీయ మ్యూజియం వరంగల్ లో ఉంది.",
+      "text_en": "Business Association located in Zanzibar.",
+      "subject": "o6",
+      "relation": "located_in",
+      "object": "c6",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d39",
+      "language": "te",
+      "text": "కళా భవనం కాకినాడ లో ఉంది.",
+      "text_en": "Cultural Center located in Dodoma.",
+      "subject": "o7",
+      "relation": "located_in",
+      "object": "c7",
+      "gloss_en": "located",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d40",
+      "language": "te",
+      "text": "సముద్ర కథ ఆంధ్ర విశ్వవిద్యాలయం లో భద్రపరచబడింది.",
+      "text_en": "Book of the Sea kept at University of Nairobi.",
+      "subject": "w0",
+      "relation": "kept_at",
+      "object": "o1",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d41",
+      "language": "te",
+      "text": "వెలుగు పాట తెలుగు అకాడమీ లో భద్రపరచబడింది.",
+      "text_en": "Song of Peace kept at National Museum.",
+      "subject": "w1",
+      "relation": "kept_at",
+      "object": "o2",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d42",
+      "language": "te",
+      "text": "కొండల కథ శాంతి సంస్థ లో భద్రపరచబడింది.",
+      "text_en": "Tales of the Mountain kept at Peace Organization.",
+      "subject": "w2",
+      "relation": "kept_at",
+      "object": "o3",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "te_d43",
+      "language": "te",
+      "text": "సాయంత్రం ఉత్తరం ఉస్మానియా కళాశాల లో భద్రపరచబడింది.",
+      "text_en": "Evening Letters kept at University of Kampala.",
+      "subject": "w3",
+      "relation": "kept_at",
+      "object": "o4",
+      "gloss_en": "kept",
+      "is_distractor": false
+    },
+    {
+      "id": "te_x00_0",
+      "language": "te",
+      "text": "అమీనా హైదరాబాద్ లో పనిచేశారు.",
+      "text_en": "Amina worked at Dar es Salaam.",
+      "subject": "amina",
+      "relation": "worked_at",
+      "object": "c0",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x00_1",
+      "language": "te",
+      "text": "అమీనా హైదరాబాద్ ని రచించారు.",
+      "text_en": "Amina author of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "author_of",
+      "object": "c0",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x01_0",
+      "language": "te",
+      "text": "అమీనా హైదరాబాద్ విశ్వవిద్యాలయం లో జన్మించారు.",
+      "text_en": "Amina born in University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "o0",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x01_1",
+      "language": "te",
+      "text": "అమీనా హైదరాబాద్ విశ్వవిద్యాలయం ని స్థాపించారు.",
+      "text_en": "Amina founded University of Dar es Salaam.",
+      "subject": "amina",
+      "relation": "founded",
+      "object": "o0",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x02_0",
+      "language": "te",
+      "text": "అమీనా శాంతి సంస్థ లో పనిచేశారు.",
+      "text_en": "Amina worked at Peace Organization.",
+      "subject": "amina",
+      "relation": "worked_at",
+      "object": "o3",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x02_1",
+      "language": "te",
+      "text": "అమీనా శాంతి సంస్థ లో జన్మించారు.",
+      "text_en": "Amina born in Peace Organization.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "o3",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x03_0",
+      "language": "te",
+      "text": "అమీనా సముద్ర కథ లో భద్రపరచబడింది.",
+      "text_en": "Amina kept at Book of the Sea.",
+      "subject": "amina",
+      "relation": "kept_at",
+      "object": "w0",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x03_1",
+      "language": "te",
+      "text": "అమీనా సముద్ర కథ లో జన్మించారు.",
+      "text_en": "Amina born in Book of the Sea.",
+      "subject": "amina",
+      "relation": "born_in",
+      "object": "w0",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x04_0",
+      "language": "te",
+      "text": "జుమా చెన్నై ని రచించారు.",
+      "text_en": "Juma author of Nairobi.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "c1",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x04_1",
+      "language": "te",
+      "text": "జుమా చెన్నై ని స్థాపించారు.",
+      "text_en": "Juma founded Nairobi.",
+      "subject": "juma",
+      "relation": "founded",
+      "object": "c1",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x05_0",
+      "language": "te",
+      "text": "జుమా ఆంధ్ర విశ్వవిద్యాలయం ని రచించారు.",
+      "text_en": "Juma author of University of Nairobi.",
+      "subject": "juma",
+      "relation": "author_of",
+      "object": "o1",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x05_1",
+      "language": "te",
+      "text": "జుమా ఆంధ్ర విశ్వవిద్యాలయం లో జన్మించారు.",
+      "text_en": "Juma born in University of Nairobi.",
+      "subject": "juma",
+      "relation": "born_in",
+      "object": "o1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x06_0",
+      "language": "te",
+      "text": "జుమా ఉస్మానియా కళాశాల లో పనిచేశారు.",
+      "text_en": "Juma worked at University of Kampala.",
+      "subject": "juma",
+      "relation": "worked_at",
+      "object": "o4",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x06_1",
+      "language": "te",
+      "text": "జుమా ఉస్మానియా కళాశాల లో భద్రపరచబడింది.",
+      "text_en": "Juma kept at University of Kampala.",
+      "subject": "juma",
+      "relation": "kept_at",
+      "object": "o4",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x07_0",
+      "language": "te",
+      "text": "జుమా వెలుగు పాట లో భద్రపరచబడింది.",
+      "text_en": "Juma kept at Song of Peace.",
+      "subject": "juma",
+      "relation": "kept_at",
+      "object": "w1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x07_1",
+      "language": "te",
+      "text": "జుమా వెలుగు పాట లో పనిచేశారు.",
+      "text_en": "Juma worked at Song of Peace.",
+      "subject": "juma",
+      "relation": "worked_at",
+      "object": "w1",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x08_0",
+      "language": "te",
+      "text": "నీమా విశాఖపట్నం ని స్థాపించారు.",
+      "text_en": "Neema founded Kampala.",
+      "subject": "neema",
+      "relation": "founded",
+      "object": "c2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x08_1",
+      "language": "te",
+      "text": "నీమా విశాఖపట్నం లో భద్రపరచబడింది.",
+      "text_en": "Neema kept at Kampala.",
+      "subject": "neema",
+      "relation": "kept_at",
+      "object": "c2",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x09_0",
+      "language": "te",
+      "text": "నీమా తెలుగు అకాడమీ ని రచించారు.",
+      "text_en": "Neema author of National Museum.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "o2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x09_1",
+      "language": "te",
+      "text": "నీమా తెలుగు అకాడమీ లో ఉంది.",
+      "text_en": "Neema located in National Museum.",
+      "subject": "neema",
+      "relation": "located_in",
+      "object": "o2",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x10_0",
+      "language": "te",
+      "text": "నీమా శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం ని రచించారు.",
+      "text_en": "Neema author of Technical College.",
+      "subject": "neema",
+      "relation": "author_of",
+      "object": "o5",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x10_1",
+      "language": "te",
+      "text": "నీమా శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం లో భద్రపరచబడింది.",
+      "text_en": "Neema kept at Technical College.",
+      "subject": "neema",
+      "relation": "kept_at",
+      "object": "o5",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x11_0",
+      "language": "te",
+      "text": "నీమా కొండల కథ లో జన్మించారు.",
+      "text_en": "Neema born in Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "born_in",
+      "object": "w2",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x11_1",
+      "language": "te",
+      "text": "నీమా కొండల కథ లో ఉంది.",
+      "text_en": "Neema located in Tales of the Mountain.",
+      "subject": "neema",
+      "relation": "located_in",
+      "object": "w2",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x12_0",
+      "language": "te",
+      "text": "బరాకా తిరుపతి లో ఉంది.",
+      "text_en": "Baraka located in Mombasa.",
+      "subject": "baraka",
+      "relation": "located_in",
+      "object": "c3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x12_1",
+      "language": "te",
+      "text": "బరాకా తిరుపతి ని స్థాపించారు.",
+      "text_en": "Baraka founded Mombasa.",
+      "subject": "baraka",
+      "relation": "founded",
+      "object": "c3",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x13_0",
+      "language": "te",
+      "text": "బరాకా శాంతి సంస్థ లో ఉంది.",
+      "text_en": "Baraka located in Peace Organization.",
+      "subject": "baraka",
+      "relation": "located_in",
+      "object": "o3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x13_1",
+      "language": "te",
+      "text": "బరాకా శాంతి సంస్థ ని స్థాపించారు.",
+      "text_en": "Baraka founded Peace Organization.",
+      "subject": "baraka",
+      "relation": "founded",
+      "object": "o3",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x14_0",
+      "language": "te",
+      "text": "బరాకా జాతీయ మ్యూజియం లో ఉంది.",
+      "text_en": "Baraka located in Business Association.",
+      "subject": "baraka",
+      "relation": "located_in",
+      "object": "o6",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x14_1",
+      "language": "te",
+      "text": "బరాకా జాతీయ మ్యూజియం ని రచించారు.",
+      "text_en": "Baraka author of Business Association.",
+      "subject": "baraka",
+      "relation": "author_of",
+      "object": "o6",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x15_0",
+      "language": "te",
+      "text": "బరాకా సాయంత్రం ఉత్తరం లో ఉంది.",
+      "text_en": "Baraka located in Evening Letters.",
+      "subject": "baraka",
+      "relation": "located_in",
+      "object": "w3",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x15_1",
+      "language": "te",
+      "text": "బరాకా సాయంత్రం ఉత్తరం లో భద్రపరచబడింది.",
+      "text_en": "Baraka kept at Evening Letters.",
+      "subject": "baraka",
+      "relation": "kept_at",
+      "object": "w3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x16_0",
+      "language": "te",
+      "text": "జవాదీ విజయవాడ లో ఉంది.",
+      "text_en": "Zawadi located in Kigali.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "c4",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x16_1",
+      "language": "te",
+      "text": "జవాదీ విజయవాడ ని రచించారు.",
+      "text_en": "Zawadi author of Kigali.",
+      "subject": "zawadi",
+      "relation": "author_of",
+      "object": "c4",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x17_0",
+      "language": "te",
+      "text": "జవాదీ ఉస్మానియా కళాశాల ని స్థాపించారు.",
+      "text_en": "Zawadi founded University of Kampala.",
+      "subject": "zawadi",
+      "relation": "founded",
+      "object": "o4",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x17_1",
+      "language": "te",
+      "text": "జవాదీ ఉస్మానియా కళాశాల లో ఉంది.",
+      "text_en": "Zawadi located in University of Kampala.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "o4",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x18_0",
+      "language": "te",
+      "text": "జవాదీ కళా భవనం లో భద్రపరచబడింది.",
+      "text_en": "Zawadi kept at Cultural Center.",
+      "subject": "zawadi",
+      "relation": "kept_at",
+      "object": "o7",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x18_1",
+      "language": "te",
+      "text": "జవాదీ కళా భవనం ని రచించారు.",
+      "text_en": "Zawadi author of Cultural Center.",
+      "subject": "zawadi",
+      "relation": "author_of",
+      "object": "o7",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x19_0",
+      "language": "te",
+      "text": "జవాదీ సముద్ర కథ లో ఉంది.",
+      "text_en": "Zawadi located in Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "located_in",
+      "object": "w0",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x19_1",
+      "language": "te",
+      "text": "జవాదీ సముద్ర కథ లో జన్మించారు.",
+      "text_en": "Zawadi born in Book of the Sea.",
+      "subject": "zawadi",
+      "relation": "born_in",
+      "object": "w0",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x20_0",
+      "language": "te",
+      "text": "హాకీ గుంటూరు లో భద్రపరచబడింది.",
+      "text_en": "Haki kept at Arusha.",
+      "subject": "haki",
+      "relation": "kept_at",
+      "object": "c5",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x20_1",
+      "language": "te",
+      "text": "హాకీ గుంటూరు లో ఉంది.",
+      "text_en": "Haki located in Arusha.",
+      "subject": "haki",
+      "relation": "located_in",
+      "object": "c5",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x21_0",
+      "language": "te",
+      "text": "హాకీ శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం లో జన్మించారు.",
+      "text_en": "Haki born in Technical College.",
+      "subject": "haki",
+      "relation": "born_in",
+      "object": "o5",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x21_1",
+      "language": "te",
+      "text": "హాకీ శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం ని స్థాపించారు.",
+      "text_en": "Haki founded Technical College.",
+      "subject": "haki",
+      "relation": "founded",
+      "object": "o5",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x22_0",
+      "language": "te",
+      "text": "హాకీ హైదరాబాద్ విశ్వవిద్యాలయం లో పనిచేశారు.",
+      "text_en": "Haki worked at University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "worked_at",
+      "object": "o0",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x22_1",
+      "language": "te",
+      "text": "హాకీ హైదరాబాద్ విశ్వవిద్యాలయం లో జన్మించారు.",
+      "text_en": "Haki born in University of Dar es Salaam.",
+      "subject": "haki",
+      "relation": "born_in",
+      "object": "o0",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x23_0",
+      "language": "te",
+      "text": "హాకీ వెలుగు పాట లో జన్మించారు.",
+      "text_en": "Haki born in Song of Peace.",
+      "subject": "haki",
+      "relation": "born_in",
+      "object": "w1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x23_1",
+      "language": "te",
+      "text": "హాకీ వెలుగు పాట లో ఉంది.",
+      "text_en": "Haki located in Song of Peace.",
+      "subject": "haki",
+      "relation": "located_in",
+      "object": "w1",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x24_0",
+      "language": "te",
+      "text": "సానా వరంగల్ లో ఉంది.",
+      "text_en": "Sana located in Zanzibar.",
+      "subject": "sana",
+      "relation": "located_in",
+      "object": "c6",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x24_1",
+      "language": "te",
+      "text": "సానా వరంగల్ ని రచించారు.",
+      "text_en": "Sana author of Zanzibar.",
+      "subject": "sana",
+      "relation": "author_of",
+      "object": "c6",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x25_0",
+      "language": "te",
+      "text": "సానా జాతీయ మ్యూజియం లో భద్రపరచబడింది.",
+      "text_en": "Sana kept at Business Association.",
+      "subject": "sana",
+      "relation": "kept_at",
+      "object": "o6",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x25_1",
+      "language": "te",
+      "text": "సానా జాతీయ మ్యూజియం ని స్థాపించారు.",
+      "text_en": "Sana founded Business Association.",
+      "subject": "sana",
+      "relation": "founded",
+      "object": "o6",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x26_0",
+      "language": "te",
+      "text": "సానా ఆంధ్ర విశ్వవిద్యాలయం లో జన్మించారు.",
+      "text_en": "Sana born in University of Nairobi.",
+      "subject": "sana",
+      "relation": "born_in",
+      "object": "o1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x26_1",
+      "language": "te",
+      "text": "సానా ఆంధ్ర విశ్వవిద్యాలయం లో ఉంది.",
+      "text_en": "Sana located in University of Nairobi.",
+      "subject": "sana",
+      "relation": "located_in",
+      "object": "o1",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x27_0",
+      "language": "te",
+      "text": "సానా కొండల కథ లో పనిచేశారు.",
+      "text_en": "Sana worked at Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "worked_at",
+      "object": "w2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x27_1",
+      "language": "te",
+      "text": "సానా కొండల కథ ని స్థాపించారు.",
+      "text_en": "Sana founded Tales of the Mountain.",
+      "subject": "sana",
+      "relation": "founded",
+      "object": "w2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x28_0",
+      "language": "te",
+      "text": "తాతు కాకినాడ లో భద్రపరచబడింది.",
+      "text_en": "Tatu kept at Dodoma.",
+      "subject": "tatu",
+      "relation": "kept_at",
+      "object": "c7",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x28_1",
+      "language": "te",
+      "text": "తాతు కాకినాడ ని స్థాపించారు.",
+      "text_en": "Tatu founded Dodoma.",
+      "subject": "tatu",
+      "relation": "founded",
+      "object": "c7",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x29_0",
+      "language": "te",
+      "text": "తాతు కళా భవనం లో జన్మించారు.",
+      "text_en": "Tatu born in Cultural Center.",
+      "subject": "tatu",
+      "relation": "born_in",
+      "object": "o7",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x29_1",
+      "language": "te",
+      "text": "తాతు కళా భవనం లో ఉంది.",
+      "text_en": "Tatu located in Cultural Center.",
+      "subject": "tatu",
+      "relation": "located_in",
+      "object": "o7",
+      "gloss_en": "located",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x30_0",
+      "language": "te",
+      "text": "తాతు తెలుగు అకాడమీ లో భద్రపరచబడింది.",
+      "text_en": "Tatu kept at National Museum.",
+      "subject": "tatu",
+      "relation": "kept_at",
+      "object": "o2",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x30_1",
+      "language": "te",
+      "text": "తాతు తెలుగు అకాడమీ లో పనిచేశారు.",
+      "text_en": "Tatu worked at National Museum.",
+      "subject": "tatu",
+      "relation": "worked_at",
+      "object": "o2",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x31_0",
+      "language": "te",
+      "text": "తాతు సాయంత్రం ఉత్తరం లో భద్రపరచబడింది.",
+      "text_en": "Tatu kept at Evening Letters.",
+      "subject": "tatu",
+      "relation": "kept_at",
+      "object": "w3",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x31_1",
+      "language": "te",
+      "text": "తాతు సాయంత్రం ఉత్తరం ని స్థాపించారు.",
+      "text_en": "Tatu founded Evening Letters.",
+      "subject": "tatu",
+      "relation": "founded",
+      "object": "w3",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x32_0",
+      "language": "te",
+      "text": "హైదరాబాద్ విశ్వవిద్యాలయం హైదరాబాద్ లో భద్రపరచబడింది.",
+      "text_en": "University of Dar es Salaam kept at Dar es Salaam.",
+      "subject": "o0",
+      "relation": "kept_at",
+      "object": "c0",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x32_1",
+      "language": "te",
+      "text": "హైదరాబాద్ విశ్వవిద్యాలయం హైదరాబాద్ ని స్థాపించారు.",
+      "text_en": "University of Dar es Salaam founded Dar es Salaam.",
+      "subject": "o0",
+      "relation": "founded",
+      "object": "c0",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x33_0",
+      "language": "te",
+      "text": "ఆంధ్ర విశ్వవిద్యాలయం చెన్నై లో భద్రపరచబడింది.",
+      "text_en": "University of Nairobi kept at Nairobi.",
+      "subject": "o1",
+      "relation": "kept_at",
+      "object": "c1",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x33_1",
+      "language": "te",
+      "text": "ఆంధ్ర విశ్వవిద్యాలయం చెన్నై లో పనిచేశారు.",
+      "text_en": "University of Nairobi worked at Nairobi.",
+      "subject": "o1",
+      "relation": "worked_at",
+      "object": "c1",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x34_0",
+      "language": "te",
+      "text": "తెలుగు అకాడమీ విశాఖపట్నం లో జన్మించారు.",
+      "text_en": "National Museum born in Kampala.",
+      "subject": "o2",
+      "relation": "born_in",
+      "object": "c2",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x34_1",
+      "language": "te",
+      "text": "తెలుగు అకాడమీ విశాఖపట్నం ని స్థాపించారు.",
+      "text_en": "National Museum founded Kampala.",
+      "subject": "o2",
+      "relation": "founded",
+      "object": "c2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x35_0",
+      "language": "te",
+      "text": "శాంతి సంస్థ తిరుపతి లో జన్మించారు.",
+      "text_en": "Peace Organization born in Mombasa.",
+      "subject": "o3",
+      "relation": "born_in",
+      "object": "c3",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x35_1",
+      "language": "te",
+      "text": "శాంతి సంస్థ తిరుపతి ని రచించారు.",
+      "text_en": "Peace Organization author of Mombasa.",
+      "subject": "o3",
+      "relation": "author_of",
+      "object": "c3",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x36_0",
+      "language": "te",
+      "text": "ఉస్మానియా కళాశాల విజయవాడ లో పనిచేశారు.",
+      "text_en": "University of Kampala worked at Kigali.",
+      "subject": "o4",
+      "relation": "worked_at",
+      "object": "c4",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x36_1",
+      "language": "te",
+      "text": "ఉస్మానియా కళాశాల విజయవాడ లో జన్మించారు.",
+      "text_en": "University of Kampala born in Kigali.",
+      "subject": "o4",
+      "relation": "born_in",
+      "object": "c4",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x37_0",
+      "language": "te",
+      "text": "శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం గుంటూరు లో జన్మించారు.",
+      "text_en": "Technical College born in Arusha.",
+      "subject": "o5",
+      "relation": "born_in",
+      "object": "c5",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x37_1",
+      "language": "te",
+      "text": "శ్రీ వెంకటేశ్వర విశ్వవిద్యాలయం గుంటూరు ని స్థాపించారు.",
+      "text_en": "Technical College founded Arusha.",
+      "subject": "o5",
+      "relation": "founded",
+      "object": "c5",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x38_0",
+      "language": "te",
+      "text": "జాతీయ మ్యూజియం వరంగల్ లో పనిచేశారు.",
+      "text_en": "Business Association worked at Zanzibar.",
+      "subject": "o6",
+      "relation": "worked_at",
+      "object": "c6",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x38_1",
+      "language": "te",
+      "text": "జాతీయ మ్యూజియం వరంగల్ లో జన్మించారు.",
+      "text_en": "Business Association born in Zanzibar.",
+      "subject": "o6",
+      "relation": "born_in",
+      "object": "c6",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x39_0",
+      "language": "te",
+      "text": "కళా భవనం కాకినాడ లో భద్రపరచబడింది.",
+      "text_en": "Cultural Center kept at Dodoma.",
+      "subject": "o7",
+      "relation": "kept_at",
+      "object": "c7",
+      "gloss_en": "kept",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x39_1",
+      "language": "te",
+      "text": "కళా భవనం కాకినాడ ని స్థాపించారు.",
+      "text_en": "Cultural Center founded Dodoma.",
+      "subject": "o7",
+      "relation": "founded",
+      "object": "c7",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x40_0",
+      "language": "te",
+      "text": "సముద్ర కథ ఆంధ్ర విశ్వవిద్యాలయం ని స్థాపించారు.",
+      "text_en": "Book of the Sea founded University of Nairobi.",
+      "subject": "w0",
+      "relation": "founded",
+      "object": "o1",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x40_1",
+      "language": "te",
+      "text": "సముద్ర కథ ఆంధ్ర విశ్వవిద్యాలయం లో జన్మించారు.",
+      "text_en": "Book of the Sea born in University of Nairobi.",
+      "subject": "w0",
+      "relation": "born_in",
+      "object": "o1",
+      "gloss_en": "born",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x41_0",
+      "language": "te",
+      "text": "వెలుగు పాట తెలుగు అకాడమీ ని స్థాపించారు.",
+      "text_en": "Song of Peace founded National Museum.",
+      "subject": "w1",
+      "relation": "founded",
+      "object": "o2",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x41_1",
+      "language": "te",
+      "text": "వెలుగు పాట తెలుగు అకాడమీ ని రచించారు.",
+      "text_en": "Song of Peace author of National Museum.",
+      "subject": "w1",
+      "relation": "author_of",
+      "object": "o2",
+      "gloss_en": "write",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x42_0",
+      "language": "te",
+      "text": "కొండల కథ శాంతి సంస్థ లో పనిచేశారు.",
+      "text_en": "Tales of the Mountain worked at Peace Organization.",
+      "subject": "w2",
+      "relation": "worked_at",
+      "object": "o3",
+      "gloss_en": "work",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x42_1",
+      "language": "te",
+      "text": "కొండల కథ శాంతి సంస్థ ని స్థాపించారు.",
+      "text_en": "Tales of the Mountain founded Peace Organization.",
+      "subject": "w2",
+      "relation": "founded",
+      "object": "o3",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x43_0",
+      "language": "te",
+      "text": "సాయంత్రం ఉత్తరం ఉస్మానియా కళాశాల ని స్థాపించారు.",
+      "text_en": "Evening Letters founded University of Kampala.",
+      "subject": "w3",
+      "relation": "founded",
+      "object": "o4",
+      "gloss_en": "found",
+      "is_distractor": true
+    },
+    {
+      "id": "te_x43_1",
+      "language": "te",
+      "text": "సాయంత్రం ఉత్తరం ఉస్మానియా కళాశాల లో జన్మించారు.",
+      "text_en": "Evening Letters born in University of Kampala.",
+      "subject": "w3",
+      "relation": "born_in",
+      "object": "o4",
+      "gloss_en": "born",
+      "is_distractor": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "sw_q01",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Amina alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Amina worked located?",
+      "answer": "Dar es Salaam",
+      "answer_en": "Dar es Salaam",
+      "answer_key": "c0",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d01",
+        "sw_d32"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "worked_at",
+          "object": "o0"
+        },
+        {
+          "subject": "o0",
+          "relation": "located_in",
+          "object": "c0"
+        }
+      ]
+    },
+    {
+      "id": "sw_q02",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Amina iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Amina located?",
+      "answer": "Mombasa",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d02",
+        "sw_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "founded",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "sw_q03",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Amina?",
+      "question_en": "Which institution keeps the work written by Amina?",
+      "answer": "Chuo Kikuu cha Nairobi",
+      "answer_en": "University of Nairobi",
+      "answer_key": "o1",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d03",
+        "sw_d40"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        }
+      ]
+    },
+    {
+      "id": "sw_q04",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Amina iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Amina located?",
+      "answer": "Nairobi",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "amina",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d03",
+        "sw_d40",
+        "sw_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "sw_q05",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Juma alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Juma worked located?",
+      "answer": "Nairobi",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d05",
+        "sw_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "worked_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "sw_q06",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Juma iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Juma located?",
+      "answer": "Kigali",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d06",
+        "sw_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "founded",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "sw_q07",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Juma?",
+      "question_en": "Which institution keeps the work written by Juma?",
+      "answer": "Makumbusho ya Kitaifa",
+      "answer_en": "National Museum",
+      "answer_key": "o2",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d07",
+        "sw_d41"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        }
+      ]
+    },
+    {
+      "id": "sw_q08",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Juma iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Juma located?",
+      "answer": "Kampala",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "juma",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d07",
+        "sw_d41",
+        "sw_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "sw_q09",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Neema alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Neema worked located?",
+      "answer": "Kampala",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d09",
+        "sw_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "worked_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "sw_q10",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Neema iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Neema located?",
+      "answer": "Arusha",
+      "answer_en": "Arusha",
+      "answer_key": "c5",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d10",
+        "sw_d37"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "founded",
+          "object": "o5"
+        },
+        {
+          "subject": "o5",
+          "relation": "located_in",
+          "object": "c5"
+        }
+      ]
+    },
+    {
+      "id": "sw_q11",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Neema?",
+      "question_en": "Which institution keeps the work written by Neema?",
+      "answer": "Shirika la Amani",
+      "answer_en": "Peace Organization",
+      "answer_key": "o3",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d11",
+        "sw_d42"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        }
+      ]
+    },
+    {
+      "id": "sw_q12",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Neema iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Neema located?",
+      "answer": "Mombasa",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "neema",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d11",
+        "sw_d42",
+        "sw_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "sw_q13",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Baraka alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Baraka worked located?",
+      "answer": "Mombasa",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d13",
+        "sw_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "worked_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "sw_q14",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Baraka iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Baraka located?",
+      "answer": "Zanzibar",
+      "answer_en": "Zanzibar",
+      "answer_key": "c6",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d14",
+        "sw_d38"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "founded",
+          "object": "o6"
+        },
+        {
+          "subject": "o6",
+          "relation": "located_in",
+          "object": "c6"
+        }
+      ]
+    },
+    {
+      "id": "sw_q15",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Baraka?",
+      "question_en": "Which institution keeps the work written by Baraka?",
+      "answer": "Chuo Kikuu cha Kampala",
+      "answer_en": "University of Kampala",
+      "answer_key": "o4",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d15",
+        "sw_d43"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        }
+      ]
+    },
+    {
+      "id": "sw_q16",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Baraka iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Baraka located?",
+      "answer": "Kigali",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "baraka",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d15",
+        "sw_d43",
+        "sw_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "sw_q17",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Zawadi alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Zawadi worked located?",
+      "answer": "Kigali",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d17",
+        "sw_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "worked_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "sw_q18",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Zawadi iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Zawadi located?",
+      "answer": "Dodoma",
+      "answer_en": "Dodoma",
+      "answer_key": "c7",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d18",
+        "sw_d39"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "founded",
+          "object": "o7"
+        },
+        {
+          "subject": "o7",
+          "relation": "located_in",
+          "object": "c7"
+        }
+      ]
+    },
+    {
+      "id": "sw_q19",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Zawadi?",
+      "question_en": "Which institution keeps the work written by Zawadi?",
+      "answer": "Chuo Kikuu cha Nairobi",
+      "answer_en": "University of Nairobi",
+      "answer_key": "o1",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d19",
+        "sw_d40"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        }
+      ]
+    },
+    {
+      "id": "sw_q20",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Zawadi iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Zawadi located?",
+      "answer": "Nairobi",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "zawadi",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d19",
+        "sw_d40",
+        "sw_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "sw_q21",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Haki alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Haki worked located?",
+      "answer": "Arusha",
+      "answer_en": "Arusha",
+      "answer_key": "c5",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d21",
+        "sw_d37"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "worked_at",
+          "object": "o5"
+        },
+        {
+          "subject": "o5",
+          "relation": "located_in",
+          "object": "c5"
+        }
+      ]
+    },
+    {
+      "id": "sw_q22",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Haki iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Haki located?",
+      "answer": "Dar es Salaam",
+      "answer_en": "Dar es Salaam",
+      "answer_key": "c0",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d22",
+        "sw_d32"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "founded",
+          "object": "o0"
+        },
+        {
+          "subject": "o0",
+          "relation": "located_in",
+          "object": "c0"
+        }
+      ]
+    },
+    {
+      "id": "sw_q23",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Haki?",
+      "question_en": "Which institution keeps the work written by Haki?",
+      "answer": "Makumbusho ya Kitaifa",
+      "answer_en": "National Museum",
+      "answer_key": "o2",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d23",
+        "sw_d41"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        }
+      ]
+    },
+    {
+      "id": "sw_q24",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Haki iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Haki located?",
+      "answer": "Kampala",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "haki",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d23",
+        "sw_d41",
+        "sw_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "sw_q25",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Sana alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Sana worked located?",
+      "answer": "Zanzibar",
+      "answer_en": "Zanzibar",
+      "answer_key": "c6",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d25",
+        "sw_d38"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "worked_at",
+          "object": "o6"
+        },
+        {
+          "subject": "o6",
+          "relation": "located_in",
+          "object": "c6"
+        }
+      ]
+    },
+    {
+      "id": "sw_q26",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Sana iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Sana located?",
+      "answer": "Nairobi",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d26",
+        "sw_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "founded",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "sw_q27",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Sana?",
+      "question_en": "Which institution keeps the work written by Sana?",
+      "answer": "Shirika la Amani",
+      "answer_en": "Peace Organization",
+      "answer_key": "o3",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d27",
+        "sw_d42"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        }
+      ]
+    },
+    {
+      "id": "sw_q28",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Sana iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Sana located?",
+      "answer": "Mombasa",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "sana",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d27",
+        "sw_d42",
+        "sw_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "sw_q29",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi ambayo Tatu alifanya kazi iko wapi?",
+      "question_en": "Where is the institution where Tatu worked located?",
+      "answer": "Dodoma",
+      "answer_en": "Dodoma",
+      "answer_key": "c7",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d29",
+        "sw_d39"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "worked_at",
+          "object": "o7"
+        },
+        {
+          "subject": "o7",
+          "relation": "located_in",
+          "object": "c7"
+        }
+      ]
+    },
+    {
+      "id": "sw_q30",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi aliyoianzisha Tatu iko katika jiji gani?",
+      "question_en": "In which city is the institution founded by Tatu located?",
+      "answer": "Kampala",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d30",
+        "sw_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "founded",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "sw_q31",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi gani inahifadhi kitabu kilichoandikwa na Tatu?",
+      "question_en": "Which institution keeps the work written by Tatu?",
+      "answer": "Chuo Kikuu cha Kampala",
+      "answer_en": "University of Kampala",
+      "answer_key": "o4",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "sw_d31",
+        "sw_d43"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        }
+      ]
+    },
+    {
+      "id": "sw_q32",
+      "language": "sw",
+      "language_name": "Swahili",
+      "question": "Taasisi inayohifadhi kitabu kilichoandikwa na Tatu iko katika jiji gani?",
+      "question_en": "In which city is the institution that keeps the work written by Tatu located?",
+      "answer": "Kigali",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "tatu",
+      "hops": 3,
+      "supporting_docs": [
+        "sw_d31",
+        "sw_d43",
+        "sw_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "bn_q01",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "আমিনা যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Amina worked located?",
+      "answer": "ঢাকা",
+      "answer_en": "Dar es Salaam",
+      "answer_key": "c0",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d01",
+        "bn_d32"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "worked_at",
+          "object": "o0"
+        },
+        {
+          "subject": "o0",
+          "relation": "located_in",
+          "object": "c0"
+        }
+      ]
+    },
+    {
+      "id": "bn_q02",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "আমিনা প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Amina located?",
+      "answer": "রাজশাহী",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d02",
+        "bn_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "founded",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "bn_q03",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "আমিনা রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Amina?",
+      "answer": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+      "answer_en": "University of Nairobi",
+      "answer_key": "o1",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d03",
+        "bn_d40"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        }
+      ]
+    },
+    {
+      "id": "bn_q04",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "আমিনা রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Amina located?",
+      "answer": "চট্টগ্রাম",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "amina",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d03",
+        "bn_d40",
+        "bn_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "bn_q05",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জুমা যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Juma worked located?",
+      "answer": "চট্টগ্রাম",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d05",
+        "bn_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "worked_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "bn_q06",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জুমা প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Juma located?",
+      "answer": "খুলনা",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d06",
+        "bn_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "founded",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "bn_q07",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জুমা রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Juma?",
+      "answer": "বাংলা একাডেমি",
+      "answer_en": "National Museum",
+      "answer_key": "o2",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d07",
+        "bn_d41"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        }
+      ]
+    },
+    {
+      "id": "bn_q08",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জুমা রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Juma located?",
+      "answer": "সিলেট",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "juma",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d07",
+        "bn_d41",
+        "bn_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "bn_q09",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "নীমা যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Neema worked located?",
+      "answer": "সিলেট",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d09",
+        "bn_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "worked_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "bn_q10",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "নীমা প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Neema located?",
+      "answer": "বরিশাল",
+      "answer_en": "Arusha",
+      "answer_key": "c5",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d10",
+        "bn_d37"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "founded",
+          "object": "o5"
+        },
+        {
+          "subject": "o5",
+          "relation": "located_in",
+          "object": "c5"
+        }
+      ]
+    },
+    {
+      "id": "bn_q11",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "নীমা রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Neema?",
+      "answer": "শান্তি সংস্থা",
+      "answer_en": "Peace Organization",
+      "answer_key": "o3",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d11",
+        "bn_d42"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        }
+      ]
+    },
+    {
+      "id": "bn_q12",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "নীমা রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Neema located?",
+      "answer": "রাজশাহী",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "neema",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d11",
+        "bn_d42",
+        "bn_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "bn_q13",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "বারাকা যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Baraka worked located?",
+      "answer": "রাজশাহী",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d13",
+        "bn_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "worked_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "bn_q14",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "বারাকা প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Baraka located?",
+      "answer": "রংপুর",
+      "answer_en": "Zanzibar",
+      "answer_key": "c6",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d14",
+        "bn_d38"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "founded",
+          "object": "o6"
+        },
+        {
+          "subject": "o6",
+          "relation": "located_in",
+          "object": "c6"
+        }
+      ]
+    },
+    {
+      "id": "bn_q15",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "বারাকা রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Baraka?",
+      "answer": "সিলেট বিশ্ববিদ্যালয়",
+      "answer_en": "University of Kampala",
+      "answer_key": "o4",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d15",
+        "bn_d43"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        }
+      ]
+    },
+    {
+      "id": "bn_q16",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "বারাকা রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Baraka located?",
+      "answer": "খুলনা",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "baraka",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d15",
+        "bn_d43",
+        "bn_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "bn_q17",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জওয়াদি যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Zawadi worked located?",
+      "answer": "খুলনা",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d17",
+        "bn_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "worked_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "bn_q18",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জওয়াদি প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Zawadi located?",
+      "answer": "ময়মনসিংহ",
+      "answer_en": "Dodoma",
+      "answer_key": "c7",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d18",
+        "bn_d39"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "founded",
+          "object": "o7"
+        },
+        {
+          "subject": "o7",
+          "relation": "located_in",
+          "object": "c7"
+        }
+      ]
+    },
+    {
+      "id": "bn_q19",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জওয়াদি রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Zawadi?",
+      "answer": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+      "answer_en": "University of Nairobi",
+      "answer_key": "o1",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d19",
+        "bn_d40"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        }
+      ]
+    },
+    {
+      "id": "bn_q20",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "জওয়াদি রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Zawadi located?",
+      "answer": "চট্টগ্রাম",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "zawadi",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d19",
+        "bn_d40",
+        "bn_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "bn_q21",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "হাকি যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Haki worked located?",
+      "answer": "বরিশাল",
+      "answer_en": "Arusha",
+      "answer_key": "c5",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d21",
+        "bn_d37"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "worked_at",
+          "object": "o5"
+        },
+        {
+          "subject": "o5",
+          "relation": "located_in",
+          "object": "c5"
+        }
+      ]
+    },
+    {
+      "id": "bn_q22",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "হাকি প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Haki located?",
+      "answer": "ঢাকা",
+      "answer_en": "Dar es Salaam",
+      "answer_key": "c0",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d22",
+        "bn_d32"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "founded",
+          "object": "o0"
+        },
+        {
+          "subject": "o0",
+          "relation": "located_in",
+          "object": "c0"
+        }
+      ]
+    },
+    {
+      "id": "bn_q23",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "হাকি রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Haki?",
+      "answer": "বাংলা একাডেমি",
+      "answer_en": "National Museum",
+      "answer_key": "o2",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d23",
+        "bn_d41"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        }
+      ]
+    },
+    {
+      "id": "bn_q24",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "হাকি রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Haki located?",
+      "answer": "সিলেট",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "haki",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d23",
+        "bn_d41",
+        "bn_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "bn_q25",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "সানা যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Sana worked located?",
+      "answer": "রংপুর",
+      "answer_en": "Zanzibar",
+      "answer_key": "c6",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d25",
+        "bn_d38"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "worked_at",
+          "object": "o6"
+        },
+        {
+          "subject": "o6",
+          "relation": "located_in",
+          "object": "c6"
+        }
+      ]
+    },
+    {
+      "id": "bn_q26",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "সানা প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Sana located?",
+      "answer": "চট্টগ্রাম",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d26",
+        "bn_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "founded",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "bn_q27",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "সানা রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Sana?",
+      "answer": "শান্তি সংস্থা",
+      "answer_en": "Peace Organization",
+      "answer_key": "o3",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d27",
+        "bn_d42"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        }
+      ]
+    },
+    {
+      "id": "bn_q28",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "সানা রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Sana located?",
+      "answer": "রাজশাহী",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "sana",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d27",
+        "bn_d42",
+        "bn_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "bn_q29",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "তাতু যে প্রতিষ্ঠানে কাজ করেছেন তা কোথায় অবস্থিত?",
+      "question_en": "Where is the institution where Tatu worked located?",
+      "answer": "ময়মনসিংহ",
+      "answer_en": "Dodoma",
+      "answer_key": "c7",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d29",
+        "bn_d39"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "worked_at",
+          "object": "o7"
+        },
+        {
+          "subject": "o7",
+          "relation": "located_in",
+          "object": "c7"
+        }
+      ]
+    },
+    {
+      "id": "bn_q30",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "তাতু প্রতিষ্ঠিত প্রতিষ্ঠানটি কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution founded by Tatu located?",
+      "answer": "সিলেট",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d30",
+        "bn_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "founded",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "bn_q31",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "তাতু রচিত গ্রন্থটি কোন প্রতিষ্ঠানে সংরক্ষিত আছে?",
+      "question_en": "Which institution keeps the work written by Tatu?",
+      "answer": "সিলেট বিশ্ববিদ্যালয়",
+      "answer_en": "University of Kampala",
+      "answer_key": "o4",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "bn_d31",
+        "bn_d43"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        }
+      ]
+    },
+    {
+      "id": "bn_q32",
+      "language": "bn",
+      "language_name": "Bengali",
+      "question": "তাতু রচিত গ্রন্থটি যে প্রতিষ্ঠানে সংরক্ষিত আছে তা কোন শহরে অবস্থিত?",
+      "question_en": "In which city is the institution that keeps the work written by Tatu located?",
+      "answer": "খুলনা",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "tatu",
+      "hops": 3,
+      "supporting_docs": [
+        "bn_d31",
+        "bn_d43",
+        "bn_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "te_q01",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "అమీనా పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Amina worked located?",
+      "answer": "హైదరాబాద్",
+      "answer_en": "Dar es Salaam",
+      "answer_key": "c0",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d01",
+        "te_d32"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "worked_at",
+          "object": "o0"
+        },
+        {
+          "subject": "o0",
+          "relation": "located_in",
+          "object": "c0"
+        }
+      ]
+    },
+    {
+      "id": "te_q02",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "అమీనా స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Amina located?",
+      "answer": "తిరుపతి",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d02",
+        "te_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "founded",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "te_q03",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "అమీనా రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Amina?",
+      "answer": "ఆంధ్ర విశ్వవిద్యాలయం",
+      "answer_en": "University of Nairobi",
+      "answer_key": "o1",
+      "query_entity": "amina",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d03",
+        "te_d40"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        }
+      ]
+    },
+    {
+      "id": "te_q04",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "అమీనా రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Amina located?",
+      "answer": "చెన్నై",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "amina",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d03",
+        "te_d40",
+        "te_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "amina",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "te_q05",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జుమా పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Juma worked located?",
+      "answer": "చెన్నై",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d05",
+        "te_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "worked_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "te_q06",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జుమా స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Juma located?",
+      "answer": "విజయవాడ",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d06",
+        "te_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "founded",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "te_q07",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జుమా రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Juma?",
+      "answer": "తెలుగు అకాడమీ",
+      "answer_en": "National Museum",
+      "answer_key": "o2",
+      "query_entity": "juma",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d07",
+        "te_d41"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        }
+      ]
+    },
+    {
+      "id": "te_q08",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జుమా రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Juma located?",
+      "answer": "విశాఖపట్నం",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "juma",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d07",
+        "te_d41",
+        "te_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "juma",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "te_q09",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "నీమా పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Neema worked located?",
+      "answer": "విశాఖపట్నం",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d09",
+        "te_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "worked_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "te_q10",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "నీమా స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Neema located?",
+      "answer": "గుంటూరు",
+      "answer_en": "Arusha",
+      "answer_key": "c5",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d10",
+        "te_d37"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "founded",
+          "object": "o5"
+        },
+        {
+          "subject": "o5",
+          "relation": "located_in",
+          "object": "c5"
+        }
+      ]
+    },
+    {
+      "id": "te_q11",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "నీమా రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Neema?",
+      "answer": "శాంతి సంస్థ",
+      "answer_en": "Peace Organization",
+      "answer_key": "o3",
+      "query_entity": "neema",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d11",
+        "te_d42"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        }
+      ]
+    },
+    {
+      "id": "te_q12",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "నీమా రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Neema located?",
+      "answer": "తిరుపతి",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "neema",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d11",
+        "te_d42",
+        "te_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "neema",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "te_q13",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "బరాకా పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Baraka worked located?",
+      "answer": "తిరుపతి",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d13",
+        "te_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "worked_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "te_q14",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "బరాకా స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Baraka located?",
+      "answer": "వరంగల్",
+      "answer_en": "Zanzibar",
+      "answer_key": "c6",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d14",
+        "te_d38"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "founded",
+          "object": "o6"
+        },
+        {
+          "subject": "o6",
+          "relation": "located_in",
+          "object": "c6"
+        }
+      ]
+    },
+    {
+      "id": "te_q15",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "బరాకా రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Baraka?",
+      "answer": "ఉస్మానియా కళాశాల",
+      "answer_en": "University of Kampala",
+      "answer_key": "o4",
+      "query_entity": "baraka",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d15",
+        "te_d43"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        }
+      ]
+    },
+    {
+      "id": "te_q16",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "బరాకా రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Baraka located?",
+      "answer": "విజయవాడ",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "baraka",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d15",
+        "te_d43",
+        "te_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "baraka",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "te_q17",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జవాదీ పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Zawadi worked located?",
+      "answer": "విజయవాడ",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d17",
+        "te_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "worked_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    },
+    {
+      "id": "te_q18",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జవాదీ స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Zawadi located?",
+      "answer": "కాకినాడ",
+      "answer_en": "Dodoma",
+      "answer_key": "c7",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d18",
+        "te_d39"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "founded",
+          "object": "o7"
+        },
+        {
+          "subject": "o7",
+          "relation": "located_in",
+          "object": "c7"
+        }
+      ]
+    },
+    {
+      "id": "te_q19",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జవాదీ రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Zawadi?",
+      "answer": "ఆంధ్ర విశ్వవిద్యాలయం",
+      "answer_en": "University of Nairobi",
+      "answer_key": "o1",
+      "query_entity": "zawadi",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d19",
+        "te_d40"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        }
+      ]
+    },
+    {
+      "id": "te_q20",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "జవాదీ రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Zawadi located?",
+      "answer": "చెన్నై",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "zawadi",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d19",
+        "te_d40",
+        "te_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "zawadi",
+          "relation": "author_of",
+          "object": "w0"
+        },
+        {
+          "subject": "w0",
+          "relation": "kept_at",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "te_q21",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "హాకీ పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Haki worked located?",
+      "answer": "గుంటూరు",
+      "answer_en": "Arusha",
+      "answer_key": "c5",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d21",
+        "te_d37"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "worked_at",
+          "object": "o5"
+        },
+        {
+          "subject": "o5",
+          "relation": "located_in",
+          "object": "c5"
+        }
+      ]
+    },
+    {
+      "id": "te_q22",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "హాకీ స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Haki located?",
+      "answer": "హైదరాబాద్",
+      "answer_en": "Dar es Salaam",
+      "answer_key": "c0",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d22",
+        "te_d32"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "founded",
+          "object": "o0"
+        },
+        {
+          "subject": "o0",
+          "relation": "located_in",
+          "object": "c0"
+        }
+      ]
+    },
+    {
+      "id": "te_q23",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "హాకీ రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Haki?",
+      "answer": "తెలుగు అకాడమీ",
+      "answer_en": "National Museum",
+      "answer_key": "o2",
+      "query_entity": "haki",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d23",
+        "te_d41"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        }
+      ]
+    },
+    {
+      "id": "te_q24",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "హాకీ రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Haki located?",
+      "answer": "విశాఖపట్నం",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "haki",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d23",
+        "te_d41",
+        "te_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "haki",
+          "relation": "author_of",
+          "object": "w1"
+        },
+        {
+          "subject": "w1",
+          "relation": "kept_at",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "te_q25",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "సానా పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Sana worked located?",
+      "answer": "వరంగల్",
+      "answer_en": "Zanzibar",
+      "answer_key": "c6",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d25",
+        "te_d38"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "worked_at",
+          "object": "o6"
+        },
+        {
+          "subject": "o6",
+          "relation": "located_in",
+          "object": "c6"
+        }
+      ]
+    },
+    {
+      "id": "te_q26",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "సానా స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Sana located?",
+      "answer": "చెన్నై",
+      "answer_en": "Nairobi",
+      "answer_key": "c1",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d26",
+        "te_d33"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "founded",
+          "object": "o1"
+        },
+        {
+          "subject": "o1",
+          "relation": "located_in",
+          "object": "c1"
+        }
+      ]
+    },
+    {
+      "id": "te_q27",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "సానా రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Sana?",
+      "answer": "శాంతి సంస్థ",
+      "answer_en": "Peace Organization",
+      "answer_key": "o3",
+      "query_entity": "sana",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d27",
+        "te_d42"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        }
+      ]
+    },
+    {
+      "id": "te_q28",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "సానా రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Sana located?",
+      "answer": "తిరుపతి",
+      "answer_en": "Mombasa",
+      "answer_key": "c3",
+      "query_entity": "sana",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d27",
+        "te_d42",
+        "te_d35"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "sana",
+          "relation": "author_of",
+          "object": "w2"
+        },
+        {
+          "subject": "w2",
+          "relation": "kept_at",
+          "object": "o3"
+        },
+        {
+          "subject": "o3",
+          "relation": "located_in",
+          "object": "c3"
+        }
+      ]
+    },
+    {
+      "id": "te_q29",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "తాతు పనిచేసిన సంస్థ ఎక్కడ ఉంది?",
+      "question_en": "Where is the institution where Tatu worked located?",
+      "answer": "కాకినాడ",
+      "answer_en": "Dodoma",
+      "answer_key": "c7",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d29",
+        "te_d39"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "worked_at",
+          "object": "o7"
+        },
+        {
+          "subject": "o7",
+          "relation": "located_in",
+          "object": "c7"
+        }
+      ]
+    },
+    {
+      "id": "te_q30",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "తాతు స్థాపించిన సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution founded by Tatu located?",
+      "answer": "విశాఖపట్నం",
+      "answer_en": "Kampala",
+      "answer_key": "c2",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d30",
+        "te_d34"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "founded",
+          "object": "o2"
+        },
+        {
+          "subject": "o2",
+          "relation": "located_in",
+          "object": "c2"
+        }
+      ]
+    },
+    {
+      "id": "te_q31",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "తాతు రచించిన గ్రంథాన్ని ఏ సంస్థ భద్రపరుస్తుంది?",
+      "question_en": "Which institution keeps the work written by Tatu?",
+      "answer": "ఉస్మానియా కళాశాల",
+      "answer_en": "University of Kampala",
+      "answer_key": "o4",
+      "query_entity": "tatu",
+      "hops": 2,
+      "supporting_docs": [
+        "te_d31",
+        "te_d43"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        }
+      ]
+    },
+    {
+      "id": "te_q32",
+      "language": "te",
+      "language_name": "Telugu",
+      "question": "తాతు రచించిన గ్రంథాన్ని భద్రపరిచే సంస్థ ఏ నగరంలో ఉంది?",
+      "question_en": "In which city is the institution that keeps the work written by Tatu located?",
+      "answer": "విజయవాడ",
+      "answer_en": "Kigali",
+      "answer_key": "c4",
+      "query_entity": "tatu",
+      "hops": 3,
+      "supporting_docs": [
+        "te_d31",
+        "te_d43",
+        "te_d36"
+      ],
+      "supporting_triples": [
+        {
+          "subject": "tatu",
+          "relation": "author_of",
+          "object": "w3"
+        },
+        {
+          "subject": "w3",
+          "relation": "kept_at",
+          "object": "o4"
+        },
+        {
+          "subject": "o4",
+          "relation": "located_in",
+          "object": "c4"
+        }
+      ]
+    }
+  ]
+}

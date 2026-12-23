@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>低资源语言检索增强多跳推理系统</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#1d2939;--muted:#667085;--line:#e4e9f0;--blue:#2563eb;--teal:#0d9488;--amber:#d97706;--red:#dc2626;--soft:#eff6ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.6}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:18px 28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+h1{margin:0;font-size:20px;font-weight:600}
+.sub{color:var(--muted);font-size:13px}
+.badges{display:flex;gap:8px;flex-wrap:wrap}
+.badge{background:var(--soft);color:var(--blue);border-radius:999px;padding:3px 12px;font-size:12px}
+main{max-width:1320px;margin:20px auto;padding:0 20px;display:grid;grid-template-columns:380px minmax(0,1fr);gap:18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.card h2{margin:0 0 12px;font-size:15px;font-weight:600}
+label{display:block;font-size:12px;color:var(--muted);margin:10px 0 4px}
+textarea,select{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:13px;font-family:inherit;color:var(--ink);background:#fff}
+textarea{resize:vertical;min-height:72px}
+.langs{display:flex;gap:8px}
+.langs button{flex:1;border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px;font-size:13px;cursor:pointer;color:var(--ink)}
+.langs button.active{border-color:var(--blue);background:var(--soft);color:var(--blue);font-weight:600}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.modes label{margin:0;display:flex;align-items:center;gap:4px;font-size:12px;color:var(--ink);background:#f9fafb;border:1px solid var(--line);padding:5px 9px;border-radius:7px;cursor:pointer}
+button.run{width:100%;margin-top:14px;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:11px;font-size:14px;font-weight:600;cursor:pointer}
+button.run:disabled{opacity:.6;cursor:wait}
+.answer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.answer .big{font-size:22px;font-weight:600;color:var(--blue)}
+.answer .en{font-size:13px;color:var(--muted)}
+.metrics{display:flex;gap:14px;flex-wrap:wrap}
+.metric{background:#f9fafb;border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:110px}
+.metric .k{font-size:11px;color:var(--muted)}
+.metric .v{font-size:17px;font-weight:600}
+.bar{height:6px;background:#e9eef6;border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px}
+.warn{background:#fffbeb;border:1px solid #fde68a;color:#92400e;padding:8px 12px;border-radius:8px;font-size:12px;margin-top:10px}
+.hop{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px dashed var(--line)}
+.hop:first-of-type{border-top:0}
+.hopnum{width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--blue);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.hopbody{flex:1;min-width:0}
+.chain{font-size:13px;font-weight:600}
+.chain span{color:var(--teal)}
+.evidence{font-size:12px;color:var(--muted);margin-top:4px}
+.evidence .doc{font-family:ui-monospace,Consolas,monospace;font-size:11px;background:#f1f5f9;padding:1px 5px;border-radius:4px;margin-right:6px}
+.rankrow{display:flex;align-items:center;gap:8px;font-size:12px;margin:6px 0}
+.rankrow .name{width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rankrow .track{flex:1;height:7px;background:#eef2f7;border-radius:99px;overflow:hidden}
+.rankrow .track i{display:block;height:100%;background:var(--teal)}
+.rankrow .val{width:52px;text-align:right;color:var(--muted)}
+.fb{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.fb button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 11px;font-size:12px;cursor:pointer;color:var(--ink)}
+.fb button:hover{border-color:var(--blue);color:var(--blue)}
+.fb .ok{color:var(--teal);font-size:12px}
+.empty{color:var(--muted);font-size:13px;padding:24px 0;text-align:center}
+footer{max-width:1320px;margin:10px auto 30px;padding:0 20px;color:var(--muted);font-size:12px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>低资源语言检索增强多跳推理系统</h1>
+  <div class="sub">Cross-lingual hybrid retrieval · A*/MCTS path search · Few-shot calibration · Contrastive re-ranking</div></div>
+  <div class="badges" id="badges"></div>
+</header>
+<main>
+  <section>
+    <div class="card">
+      <h2>1. 输入问题</h2>
+      <label>语言 Language</label>
+      <div class="langs" id="langs"></div>
+      <label for="sample">示例问题</label>
+      <select id="sample"></select>
+      <label for="question">低资源语言问题</label>
+      <textarea id="question" placeholder="输入斯瓦希里语 / 孟加拉语 / 泰卢固语问题"></textarea>
+      <label for="question_en">英文概念桥接（可选，留空则仅使用原文检索）</label>
+      <textarea id="question_en" placeholder="English pivot for cross-lingual concept alignment"></textarea>
+      <label>推理模式</label>
+      <div class="modes">
+        <label><input type="radio" name="mode" value="full" checked> 完整系统</label>
+        <label><input type="radio" name="mode" value="rag"> Top-3 RAG</label>
+        <label><input type="radio" name="mode" value="bm25"> BM25 单跳</label>
+      </div>
+      <button class="run" id="run">运行推理</button>
+    </div>
+    <div class="card">
+      <h2>系统说明</h2>
+      <div class="sub">检索阶段以跨语言词典与字符 n-gram BM25 打分构建证据图；搜索阶段以 A* 为主、MCTS 兜底探索 2–3 跳路径；小样本校准与对比重排给出置信度与幻觉风险，高风险时触发拒答。</div>
+    </div>
+  </section>
+  <section>
+    <div class="card">
+      <h2>2. 推理结果</h2>
+      <div id="result" class="empty">选择示例问题并点击「运行推理」查看证据路径</div>
+    </div>
+  </section>
+</main>
+<footer>《人工智能》期末课程项目 · GitHub: fish070211/-low-resource-rag-reasoner</footer>
+<script>
+let META=null, LANG='sw';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function init(){
+  META=await (await fetch('/api/meta')).json();
+  $('badges').innerHTML=[`${META.languages.length} languages`,`${META.documents} documents`,`${META.questions} QA`].map(x=>`<span class="badge">${x}</span>`).join('');
+  $('langs').innerHTML=META.languages.map(l=>`<button data-lang="${l}" class="${l===LANG?'active':''}">${l.toUpperCase()}</button>`).join('');
+  $('langs').onclick=e=>{const b=e.target.closest('button');if(b){LANG=b.dataset.lang;[...$('langs').children].forEach(x=>x.classList.toggle('active',x===b));loadSamples();}};
+  loadSamples();
+}
+function loadSamples(){
+  const list=META.samples[LANG]||[];
+  $('sample').innerHTML=list.map((s,i)=>`<option value="${i}">${esc(s.question_en)}</option>`).join('');
+  fillSample();
+}
+function fillSample(){
+  const s=META.samples[LANG][+$('sample').value||0];if(!s)return;
+  $('question').value=s.question; $('question_en').value=s.question_en;
+}
+$('sample').onchange=fillSample;
+$('run').onclick=async()=>{
+  const btn=$('run');btn.disabled=true;btn.textContent='推理中...';
+  const mode=document.querySelector('input[name="mode"]:checked').value;
+  try{
+    const res=await (await fetch('/api/reason',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({question:$('question').value,language:LANG,question_en:$('question_en').value,mode})})).json();
+    render(res);
+  }catch(e){$('result').innerHTML=`<div class="empty">请求失败：${esc(e)}</div>`;}
+  btn.disabled=false;btn.textContent='运行推理';
+};
+function render(r){
+  const conf=Math.round((r.confidence||0)*100), risk=Math.round((r.hallucination_risk||0)*100);
+  const riskColor=risk>=60?'var(--red)':risk>=30?'var(--amber)':'var(--teal)';
+  let html=`<div class="answer"><div><div class="big">${esc(r.abstain?'不予回答（高风险）':(r.answer||'未找到答案'))}</div>
+    <div class="en">English: ${esc(r.answer_en||'—')} · mode: ${esc(r.mode)}</div></div>
+    <div class="metrics">
+      <div class="metric"><div class="k">综合置信度</div><div class="v">${conf}%</div><div class="bar"><i style="width:${conf}%;background:var(--blue)"></i></div></div>
+      <div class="metric"><div class="k">幻觉风险</div><div class="v" style="color:${riskColor}">${risk}%</div><div class="bar"><i style="width:${risk}%;background:${riskColor}"></i></div></div>
+    </div></div>`;
+  if(r.abstain)html+=`<div class="warn">高风险预警：最佳证据链包含冲突关系，系统已阻断答案输出以避免幻觉。</div>`;
+  if(r.timings&&r.timings.retrieval_s!==undefined)html+=`<div class="sub" style="margin-top:8px">检索 ${(r.timings.retrieval_s*1000).toFixed(1)} ms · 路径搜索 ${(r.timings.search_s*1000).toFixed(1)} ms</div>`;
+  if(r.path&&r.path.length){
+    html+=`<h2 style="margin:18px 0 6px;font-size:14px">多跳证据路径（${r.path.length} hops）</h2>`;
+    html+=r.path.map((e,i)=>`<div class="hop"><div class="hopnum">${i+1}</div><div class="hopbody">
+      <div class="chain">${esc(e.subject_text)} <span>—[${esc(e.gloss_en)}]→</span> ${esc(e.object_text)}</div>
+      <div class="evidence"><span class="doc">${esc(e.doc_id)}</span>${esc(e.text)}</div>
+      <div class="evidence">${esc(e.text_en)} · edge weight ${esc(e.weight)}</div></div></div>`).join('');
+  }
+  if(r.retrieval_top&&r.retrieval_top.length){
+    const mx=Math.max(...r.retrieval_top.map(x=>x.score))||1;
+    html+=`<h2 style="margin:18px 0 6px;font-size:14px">Top-6 检索证据</h2>`;
+    html+=r.retrieval_top.map(x=>`<div class="rankrow"><div class="name">${esc(x.doc_id)}</div>
+      <div class="track"><i style="width:${Math.round(100*x.score/mx)}%"></i></div>
+      <div class="val">${x.score.toFixed(2)}</div></div>`).join('');
+  }
+  if(r.candidates&&r.candidates.length){
+    html+=`<h2 style="margin:18px 0 6px;font-size:14px">候选答案排序</h2>`;
+    html+=r.candidates.map(c=>`<div class="rankrow"><div class="name">${esc(c.answer_en)}</div>
+      <div class="track"><i style="width:${Math.round(100*c.score)}%"></i></div>
+      <div class="val">${c.score.toFixed(2)}</div><div class="val">risk ${c.risk.toFixed(2)}</div></div>`).join('');
+  }
+  html+=`<div class="fb"><span class="sub">人工评估：</span>
+    <button onclick="feedback(1,1,0)">正确 · 证据充分</button>
+    <button onclick="feedback(0,0,1)">幻觉 / 证据冲突</button>
+    <button onclick="feedback(0,1,0)">证据对但答案错</button>
+    <span class="ok" id="fbmsg"></span></div>`;
+  $('result').className='';$('result').innerHTML=html;
+}
+window.feedback=async(c,e,h)=>{
+  await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({question:$('question').value,language:LANG,answer:$('question_en').value,
+      correct:c,evidence_ok:e,hallucination:h})});
+  $('fbmsg').textContent='已记录反馈，感谢评估';
+};
+init();
+</script>
+</body>
+</html>

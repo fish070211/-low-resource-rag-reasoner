@@ -1,0 +1,8 @@
+﻿system,n,EM,F1,evidence_hit,evidence_precision,hallucination_rate,abstain_rate,risk_auc,brier,ece,avg_latency_ms
+BM25 (single-hop baseline),78,0.141,0.158,0.0,0.141,0.859,0.0,0.5,0.25,0.5,2.05
+Top-3 RAG (no path reasoning),78,0.141,0.1484,0.0,0.1325,1.0,0.0,0.5,0.25,0.5,1.97
+A* + retrieval only,78,0.1667,0.1799,0.0256,0.1731,0.859,0.0,0.5,0.25,0.4744,4.91
++ cross-lingual glossary,78,0.2179,0.228,0.1026,0.1667,0.8718,0.0,0.5,0.25,0.3974,5.03
++ semantic alignment (A*),78,0.8718,0.8718,0.8718,0.8718,0.1282,0.0,0.5,0.25,0.3718,6.63
++ few-shot calibration,78,0.859,0.859,0.859,0.859,0.141,0.0,0.6784,0.1916,0.2777,5.68
+Full system (A*/MCTS + calib + contrastive),78,0.8846,0.8846,0.8846,0.8846,0.1154,0.0,0.6353,0.1752,0.2572,7.45

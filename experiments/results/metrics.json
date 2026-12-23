@@ -1,0 +1,204 @@
+{
+  "benchmark": "LR-MultiHop-Bench v1",
+  "documents": 396,
+  "calibration_size": 18,
+  "test_size": 78,
+  "systems": [
+    {
+      "system": "BM25 (single-hop baseline)",
+      "n": 78,
+      "EM": 0.141,
+      "F1": 0.158,
+      "evidence_hit": 0.0,
+      "evidence_precision": 0.141,
+      "hallucination_rate": 0.859,
+      "abstain_rate": 0.0,
+      "risk_auc": 0.5,
+      "brier": 0.25,
+      "ece": 0.5,
+      "avg_latency_ms": 2.05,
+      "per_language": {
+        "sw": {
+          "EM": 0.1154,
+          "evidence_hit": 0.0
+        },
+        "bn": {
+          "EM": 0.1923,
+          "evidence_hit": 0.0
+        },
+        "te": {
+          "EM": 0.1154,
+          "evidence_hit": 0.0
+        }
+      }
+    },
+    {
+      "system": "Top-3 RAG (no path reasoning)",
+      "n": 78,
+      "EM": 0.141,
+      "F1": 0.1484,
+      "evidence_hit": 0.0,
+      "evidence_precision": 0.1325,
+      "hallucination_rate": 1.0,
+      "abstain_rate": 0.0,
+      "risk_auc": 0.5,
+      "brier": 0.25,
+      "ece": 0.5,
+      "avg_latency_ms": 1.97,
+      "per_language": {
+        "sw": {
+          "EM": 0.1154,
+          "evidence_hit": 0.0
+        },
+        "bn": {
+          "EM": 0.1923,
+          "evidence_hit": 0.0
+        },
+        "te": {
+          "EM": 0.1154,
+          "evidence_hit": 0.0
+        }
+      }
+    },
+    {
+      "system": "A* + retrieval only",
+      "n": 78,
+      "EM": 0.1667,
+      "F1": 0.1799,
+      "evidence_hit": 0.0256,
+      "evidence_precision": 0.1731,
+      "hallucination_rate": 0.859,
+      "abstain_rate": 0.0,
+      "risk_auc": 0.5,
+      "brier": 0.25,
+      "ece": 0.4744,
+      "avg_latency_ms": 4.91,
+      "per_language": {
+        "sw": {
+          "EM": 0.1154,
+          "evidence_hit": 0.0
+        },
+        "bn": {
+          "EM": 0.2308,
+          "evidence_hit": 0.0
+        },
+        "te": {
+          "EM": 0.1538,
+          "evidence_hit": 0.0769
+        }
+      }
+    },
+    {
+      "system": "+ cross-lingual glossary",
+      "n": 78,
+      "EM": 0.2179,
+      "F1": 0.228,
+      "evidence_hit": 0.1026,
+      "evidence_precision": 0.1667,
+      "hallucination_rate": 0.8718,
+      "abstain_rate": 0.0,
+      "risk_auc": 0.5,
+      "brier": 0.25,
+      "ece": 0.3974,
+      "avg_latency_ms": 5.03,
+      "per_language": {
+        "sw": {
+          "EM": 0.1923,
+          "evidence_hit": 0.0
+        },
+        "bn": {
+          "EM": 0.2692,
+          "evidence_hit": 0.2308
+        },
+        "te": {
+          "EM": 0.1923,
+          "evidence_hit": 0.0769
+        }
+      }
+    },
+    {
+      "system": "+ semantic alignment (A*)",
+      "n": 78,
+      "EM": 0.8718,
+      "F1": 0.8718,
+      "evidence_hit": 0.8718,
+      "evidence_precision": 0.8718,
+      "hallucination_rate": 0.1282,
+      "abstain_rate": 0.0,
+      "risk_auc": 0.5,
+      "brier": 0.25,
+      "ece": 0.3718,
+      "avg_latency_ms": 6.63,
+      "per_language": {
+        "sw": {
+          "EM": 0.9615,
+          "evidence_hit": 0.9615
+        },
+        "bn": {
+          "EM": 0.8462,
+          "evidence_hit": 0.8462
+        },
+        "te": {
+          "EM": 0.8077,
+          "evidence_hit": 0.8077
+        }
+      }
+    },
+    {
+      "system": "+ few-shot calibration",
+      "n": 78,
+      "EM": 0.859,
+      "F1": 0.859,
+      "evidence_hit": 0.859,
+      "evidence_precision": 0.859,
+      "hallucination_rate": 0.141,
+      "abstain_rate": 0.0,
+      "risk_auc": 0.6784,
+      "brier": 0.1916,
+      "ece": 0.2777,
+      "avg_latency_ms": 5.68,
+      "per_language": {
+        "sw": {
+          "EM": 0.9615,
+          "evidence_hit": 0.9615
+        },
+        "bn": {
+          "EM": 0.8077,
+          "evidence_hit": 0.8077
+        },
+        "te": {
+          "EM": 0.8077,
+          "evidence_hit": 0.8077
+        }
+      }
+    },
+    {
+      "system": "Full system (A*/MCTS + calib + contrastive)",
+      "n": 78,
+      "EM": 0.8846,
+      "F1": 0.8846,
+      "evidence_hit": 0.8846,
+      "evidence_precision": 0.8846,
+      "hallucination_rate": 0.1154,
+      "abstain_rate": 0.0,
+      "risk_auc": 0.6353,
+      "brier": 0.1752,
+      "ece": 0.2572,
+      "avg_latency_ms": 7.45,
+      "per_language": {
+        "sw": {
+          "EM": 1.0,
+          "evidence_hit": 1.0
+        },
+        "bn": {
+          "EM": 0.8462,
+          "evidence_hit": 0.8462
+        },
+        "te": {
+          "EM": 0.8077,
+          "evidence_hit": 0.8077
+        }
+      }
+    }
+  ]
+}
